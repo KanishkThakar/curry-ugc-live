@@ -61,10 +61,14 @@
    "comments": 0,
    "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-08T15:40:11.488Z",
+   "updated": "2026-12-08T23:35:44.647Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
+     "v": 1407
+    },
+    {
+     "t": "2026-12-08T23:35:44.647Z",
      "v": 1407
     }
    ]
@@ -146,10 +150,14 @@
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-08T15:40:11.488Z",
+   "updated": "2026-12-08T23:35:44.647Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
+     "v": 45
+    },
+    {
+     "t": "2026-12-08T23:35:44.647Z",
      "v": 45
     }
    ]
@@ -231,10 +239,14 @@
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-08T15:40:11.488Z",
+   "updated": "2026-12-08T23:35:44.647Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
+     "v": 1358
+    },
+    {
+     "t": "2026-12-08T23:35:44.647Z",
      "v": 1358
     }
    ]
@@ -410,6 +422,6 @@
    "followers": 13
   }
  ],
- "updatedAt": "2026-12-08T23:19:27.935Z",
+ "updatedAt": "2026-12-08T23:35:44.647Z",
  "lastCounts": "2026-12-08T23:19:27.557Z"
 }
