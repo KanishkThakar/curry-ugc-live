@@ -31,7 +31,7 @@ function upsert(c, platform, p) {
   const t = new Date().toISOString();
   if (ex) {
     ex.views = Math.max(num(ex.views), num(p.views)); ex.likes = Math.max(num(ex.likes), num(p.likes)); ex.comments = Math.max(num(ex.comments), num(p.comments));
-    if (!ex.thumb && p.thumb) ex.thumb = p.thumb; ex.updated = t;
+    if (https(p.thumb)) ex.thumb = https(p.thumb); ex.updated = t;
     ex.history = [...(ex.history || []), { t, v: ex.views }].slice(-60);
     return;
   }
@@ -68,7 +68,7 @@ async function apify(handles, token) {
         if (!tgt || tgt.error || !it.shortCode) continue;
         const rec = { id: it.shortCode, url: it.url, ts: it.timestamp, type: 'Reel', views: num(it.videoPlayCount || it.videoViewCount), likes: Math.max(0, num(it.likesCount)), comments: num(it.commentsCount), caption: it.caption || '', thumb: it.displayUrl || '' };
         const ex = tgt.posts.find((p) => p.id === it.shortCode);
-        if (ex) Object.assign(ex, { views: Math.max(ex.views, rec.views), likes: Math.max(ex.likes, rec.likes), comments: Math.max(ex.comments, rec.comments), type: 'Reel', thumb: ex.thumb || rec.thumb });
+        if (ex) Object.assign(ex, { views: Math.max(ex.views, rec.views), likes: Math.max(ex.likes, rec.likes), comments: Math.max(ex.comments, rec.comments), type: 'Reel', thumb: rec.thumb || ex.thumb });
         else tgt.posts.push(rec);
       }
     } catch (e) { log('reel scraper:', e.message); }
@@ -152,6 +152,26 @@ if (MODE === 'apify') {
     await sleep(1500 + Math.random() * 1500);
   }
   state.lastCounts = new Date().toISOString();
+}
+// Instagram image links expire within hours and refuse other sites, so the board keeps its own copies in thumbs/.
+async function keep(url, file) {
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok || !/^image\//.test(r.headers.get('content-type') || '')) return false;
+    const b = Buffer.from(await r.arrayBuffer());
+    if (b.length < 500) return false;
+    fs.mkdirSync('thumbs', { recursive: true }); fs.writeFileSync(file, b); return true;
+  } catch { return false; }
+}
+for (const v of state.videos) {
+  if (v.platform !== 'Instagram' || !v.thumb || v.thumb === v.thumbSrc) continue;
+  const file = `thumbs/${v.id.replace(/[^\w-]/g, '_')}.jpg`;
+  if (await keep(v.thumb, file)) { v.thumbFile = file; v.thumbSrc = v.thumb; }
+}
+for (const [cid, st] of Object.entries(state.creators || {})) {
+  const ig = st?.ig; if (!ig?.pic || ig.pic === ig.picSrc) continue;
+  const file = `thumbs/pic_${cid.replace(/[^\w-]/g, '_')}.jpg`;
+  if (await keep(ig.pic, file)) { ig.picFile = file; ig.picSrc = ig.pic; }
 }
 state.updatedAt = new Date().toISOString();
 state.videos.sort((a, b) => (b.date || '').localeCompare(a.date || ''));

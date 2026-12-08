@@ -118,7 +118,7 @@ function render(d) {
   }).join('') : '<div class="empty">No creators yet.</div>';
   const v = d.videos;
   $('#videos').innerHTML = v.length ? `<div class="tw"><table><thead><tr><th></th><th>Date</th><th>Creator</th><th>Platform</th><th>Topic</th><th class="n">Views</th><th class="n">Likes</th><th class="n">Comments</th></tr></thead><tbody>${v.map((x) => `<tr>
-    <td>${x.thumb ? `<img class="thumb" src="${esc(x.thumb)}" alt="" referrerpolicy="no-referrer" loading="lazy">` : '<div class="thumb"></div>'}</td>
+    <td>${(x.thumbFile || (x.platform !== 'Instagram' && x.thumb)) ? `<img class="thumb" src="${esc(x.thumbFile || x.thumb)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.outerHTML='<div class=&quot;thumb&quot;></div>'">` : '<div class="thumb"></div>'}</td>
     <td style="white-space:nowrap">${dS(x.date)}</td><td>${esc(x.creatorName)}</td><td>${esc(x.platform)}</td>
     <td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.topic || 'Open video')}</a>` : esc(x.topic)}</td>
     <td class="n">${fmt(x.views)}</td><td class="n">${fmt(x.likes)}</td><td class="n">${fmt(x.comments)}</td></tr>`).join('')}</tbody></table></div>`
@@ -137,7 +137,7 @@ function build(creators, st) {
     const sumV = (a) => a.reduce((n, x) => n + (Number(x.views) || 0), 0);
     return {
       id: c.id, name: c.name, status: c.status, niche: c.niche, onboarded: c.onboarded, postingStart: c.postingStart, videosPerDay: Number(c.videosPerDay) || 2,
-      instagram: c.instagram ? { handle: c.instagram, url: 'https://www.instagram.com/' + c.instagram + '/', followers: ig.followers ?? null, following: ig.following ?? null, posts: ig.posts ?? null, pic: ig.pic || '', updated: ig.lastFetched || null } : null,
+      instagram: c.instagram ? { handle: c.instagram, url: 'https://www.instagram.com/' + c.instagram + '/', followers: ig.followers ?? null, following: ig.following ?? null, posts: ig.posts ?? null, pic: ig.picFile || '', updated: ig.lastFetched || null } : null,
       youtube: c.youtube ? { url: /^https:/.test(c.youtube) ? c.youtube : 'https://www.youtube.com/' + c.youtube.replace(/^@?/, '@'), title: s.yt?.title || '' } : null,
       videos: { total: v.length, week: wk.length, today: td.length, views: sumV(v), weekViews: sumV(wk) },
       followerHistory: (st.snapshots || []).filter((x) => x.creatorId === c.id && x.platform === 'Instagram').sort((a, b) => a.date.localeCompare(b.date)).slice(-14),
