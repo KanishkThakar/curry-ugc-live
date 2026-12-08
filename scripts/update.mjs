@@ -168,6 +168,20 @@ for (const v of state.videos) {
   const file = `thumbs/${v.id.replace(/[^\w-]/g, '_')}.jpg`;
   if (await keep(v.thumb, file)) { v.thumbFile = file; v.thumbSrc = v.thumb; }
 }
+// Mac helper: a reel still without a saved thumbnail gets one through yt-dlp, when it is installed.
+if (MODE === 'counts') {
+  const { execFileSync } = await import('node:child_process');
+  for (const v of state.videos) {
+    if (v.platform !== 'Instagram' || v.thumbFile || v.placeholder || !/\/(p|reel)\//.test(v.link || '')) continue;
+    const base = `thumbs/${v.id.replace(/[^\w-]/g, '_')}`;
+    try {
+      fs.mkdirSync('thumbs', { recursive: true });
+      execFileSync('yt-dlp', ['-q', '--no-warnings', '--skip-download', '--write-thumbnail', '--convert-thumbnails', 'jpg', '-o', `${base}.%(ext)s`, v.link], { timeout: 60000, stdio: 'ignore', env: { ...process.env, PATH: `/opt/homebrew/bin:/usr/local/bin:${process.env.PATH || ''}` } });
+      if (fs.existsSync(`${base}.jpg`)) { v.thumbFile = `${base}.jpg`; v.thumbSrc = v.thumb || ''; }
+    } catch { /* try again on the next run */ }
+    await sleep(3000);
+  }
+}
 for (const [cid, st] of Object.entries(state.creators || {})) {
   const ig = st?.ig; if (!ig?.pic || ig.pic === ig.picSrc) continue;
   const file = `thumbs/pic_${cid.replace(/[^\w-]/g, '_')}.jpg`;
