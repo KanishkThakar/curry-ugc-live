@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curry UGC Live</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F2EA;--card:#fff;--ink:#26211D;--ink2:#4A433C;--mute:#8A8178;--line:#E9E0D3;--soft:#FBF8F3;--or:#F47320;--orsoft:#FDEBDD;--gr:#2E9E6A;--grsoft:#E2F4EA;--am:#C98418;--amsoft:#FCF0DA;--bl:#3C6FD9;--blsoft:#E5EDFB;--d:'Outfit',Inter,system-ui,sans-serif;--f:Inter,system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#171412;--card:#211D1A;--ink:#F4EEE6;--ink2:#D3CBC0;--mute:#9D9387;--line:#352F2A;--soft:#1C1916;--orsoft:#3A2517;--grsoft:#16301F;--amsoft:#33280F;--blsoft:#1A2440;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left)) 60px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+header img{height:34px;width:auto}
+@media (prefers-color-scheme:dark){header img.logo{filter:invert(1) hue-rotate(180deg)}}
+header h1{font:700 22px/1.1 var(--d);margin:0;letter-spacing:-.3px}
+header .sub{color:var(--mute);font-size:13px}
+.live{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute);font-weight:500}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 0 rgba(46,158,106,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(46,158,106,0)}100%{box-shadow:0 0 0 0 rgba(46,158,106,0)}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.kpi small{color:var(--mute);font-size:12px;font-weight:500}
+.kpi b{display:block;font:700 28px/1.1 var(--d);margin-top:6px;letter-spacing:-.6px;font-variant-numeric:tabular-nums}
+h2{font:600 17px var(--d);margin:0 0 12px;display:flex;align-items:baseline;gap:10px}h2 span{font:500 12.5px var(--f);color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-bottom:28px}
+.cr{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.top{display:flex;gap:12px;align-items:center;min-width:0}
+.av{width:48px;height:48px;border-radius:50%;flex:none;overflow:hidden;display:grid;place-items:center;color:#fff;font:700 17px var(--d)}
+.av img{width:100%;height:100%;object-fit:cover}
+.who{min-width:0}.who b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who a{font-size:12.5px;color:var(--mute);text-decoration:none}.who a:hover{color:var(--or)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.p-posted{background:var(--grsoft);color:var(--gr)}.p-none{background:var(--amsoft);color:var(--am)}.p-not{background:var(--blsoft);color:var(--bl)}.p-nohandle{background:var(--soft);color:var(--mute);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats div{background:var(--soft);border-radius:12px;padding:9px 10px}
+.stats b{display:block;font:700 18px var(--d);font-variant-numeric:tabular-nums}.stats small{color:var(--mute);font-size:11px}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute);flex-wrap:wrap}
+.spark{height:30px}
+.vids{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mute);font-weight:600;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--soft);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.thumb{width:40px;height:50px;border-radius:8px;object-fit:cover;background:var(--soft);display:block}
+.empty{padding:36px 16px;text-align:center;color:var(--mute)}
+footer{margin-top:22px;color:var(--mute);font-size:12px;text-align:center}
+.err{background:var(--amsoft);color:var(--am);padding:10px 14px;border-radius:12px;margin-bottom:16px;display:none}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.live{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="logo" src="logo.png" alt="Curry">
+    <div><h1>UGC Live</h1><div class="sub">Creator program · followers, posts and videos</div></div>
+    <div class="live"><span class="dot"></span><span id="upd">Loading…</span></div>
+  </header>
+  <div class="err" id="err"></div>
+  <section class="kpis" id="kpis"></section>
+  <h2>Creators <span id="crsub"></span></h2>
+  <section class="grid" id="creators"><div class="empty">Loading creators…</div></section>
+  <h2>Latest videos <span>auto-tracked as creators post</span></h2>
+  <section class="vids" id="videos"><div class="empty">Loading…</div></section>
+  <footer>Refreshes every minute. Reels, views, likes and comments update every 6 hours from the cloud; followers about every 30 minutes.</footer>
+</div>
+<script>
+(() => {
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = (n) => { if (n === null || n === undefined) return '—'; n = Number(n) || 0; const a = Math.abs(n); if (a >= 1e6) return (n/1e6).toFixed(1).replace(/\.0$/,'')+'M'; if (a >= 1e3) return (n/1e3).toFixed(1).replace(/\.0$/,'')+'K'; return String(n); };
+const dS = (s) => s ? new Date(s + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) : '—';
+const ago = (iso) => { if (!iso) return 'never'; const s = (Date.now() - new Date(iso)) / 1000; if (s < 90) return 'just now'; if (s < 3600) return Math.round(s/60) + ' min ago'; if (s < 86400) return Math.round(s/3600) + ' h ago'; return Math.round(s/86400) + ' d ago'; };
+const hue = (s) => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+const ini = (n) => (String(n).replace(/\(.*?\)/g,'').match(/[\p{L}\p{N}]+/gu) || ['?']).map((w) => w[0]).slice(0,2).join('').toUpperCase();
+function spark(h) {
+  if (!h || h.length < 2) return '';
+  const v = h.map((x) => x.followers), mx = Math.max(...v), mn = Math.min(...v), W = 120, H = 30;
+  const pts = v.map((y, i) => `${(i/(v.length-1))*W},${H-3-((y-mn)/Math.max(1,mx-mn))*(H-6)}`).join(' ');
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="var(--or)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+}
+function badge(c, today) {
+  if (!c.instagram) return '<span class="pill p-nohandle">No Instagram yet</span>';
+  if (c.videos.today) return `<span class="pill p-posted">Posted ${c.videos.today} today</span>`;
+  if (c.instagram.posts) return '<span class="pill p-not">Not posted today</span>';
+  if (c.postingStart && today < c.postingStart) return `<span class="pill p-none">Warm-up · posts from ${dS(c.postingStart)}</span>`;
+  return '<span class="pill p-none">No posts yet</span>';
+}
+function render(d) {
+  const cs = d.creators;
+  const sum = (f) => cs.reduce((a, c) => a + (f(c) || 0), 0);
+  const postedToday = cs.filter((c) => c.videos.today).length;
+  $('#kpis').innerHTML = [
+    ['Creators', cs.length], ['Total followers', fmt(sum((c) => c.instagram?.followers))], ['Instagram posts', fmt(sum((c) => c.instagram?.posts))],
+    ['Videos this week', fmt(sum((c) => c.videos.week))], ['Posted today', `${postedToday}/${cs.length}`],
+  ].map(([l, v]) => `<div class="kpi"><small>${l}</small><b>${v}</b></div>`).join('');
+  $('#crsub').textContent = `${cs.length} in the program`;
+  $('#creators').innerHTML = cs.length ? cs.map((c) => {
+    const ig = c.instagram;
+    const first = c.followerHistory?.[0], last = c.followerHistory?.[c.followerHistory.length - 1];
+    const delta = first && last && last.followers !== first.followers ? last.followers - first.followers : null;
+    return `<article class="cr">
+      <div class="top"><div class="av" style="background:hsl(${hue(c.name)} 60% 50%)">${ig?.pic ? `<img src="${esc(ig.pic)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">` : esc(ini(c.name))}</div>
+        <div class="who"><b>${esc(c.name)}</b>${ig ? `<a href="${esc(ig.url)}" target="_blank" rel="noopener">@${esc(ig.handle)}</a>` : `<span class="who" style="color:var(--mute);font-size:12.5px">${esc(c.niche || c.status)}</span>`}${c.youtube ? ` · <a href="${esc(c.youtube.url)}" target="_blank" rel="noopener">YouTube</a>` : ''}</div></div>
+      <div>${badge(c, d.today)}</div>
+      <div class="stats"><div><b>${fmt(ig?.followers)}</b><small>followers</small></div><div><b>${fmt(ig?.posts)}</b><small>IG posts</small></div><div><b>${fmt(c.videos.weekViews)}</b><small>views (week)</small></div></div>
+      <div class="meta"><span>${c.videos.week} video${c.videos.week === 1 ? '' : 's'} this week · target ${c.videosPerDay}/day</span>${delta !== null ? `<span style="color:${delta >= 0 ? 'var(--gr)' : 'var(--or)'}">${delta >= 0 ? '+' : ''}${fmt(delta)} followers</span>` : ''}</div>
+      ${spark(c.followerHistory)}
+      <div class="meta"><span>Onboarded ${dS(c.onboarded)}</span><span>${ig?.updated ? 'IG checked ' + ago(ig.updated) : ''}</span></div>
+    </article>`;
+  }).join('') : '<div class="empty">No creators yet.</div>';
+  const v = d.videos;
+  $('#videos').innerHTML = v.length ? `<div class="tw"><table><thead><tr><th></th><th>Date</th><th>Creator</th><th>Platform</th><th>Topic</th><th class="n">Views</th><th class="n">Likes</th><th class="n">Comments</th></tr></thead><tbody>${v.map((x) => `<tr>
+    <td>${x.thumb ? `<img class="thumb" src="${esc(x.thumb)}" alt="" referrerpolicy="no-referrer" loading="lazy">` : '<div class="thumb"></div>'}</td>
+    <td style="white-space:nowrap">${dS(x.date)}</td><td>${esc(x.creatorName)}</td><td>${esc(x.platform)}</td>
+    <td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.topic || 'Open video')}</a>` : esc(x.topic)}</td>
+    <td class="n">${fmt(x.views)}</td><td class="n">${fmt(x.likes)}</td><td class="n">${fmt(x.comments)}</td></tr>`).join('')}</tbody></table></div>`
+    : '<div class="empty">No videos yet. They appear here automatically as soon as a creator posts.</div>';
+  $('#upd').textContent = `Live · data updated ${ago(d.updatedAt)}`;
+}
+const TZ = 'Asia/Kolkata';
+const ymd = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(d));
+const wkStart = (s) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
+function build(creators, st) {
+  const today = ymd(), ws = wkStart(today);
+  const list = creators.filter((c) => !['Dropped', 'Prospect'].includes(c.status));
+  const cs = list.map((c) => {
+    const s = st.creators?.[c.id] || {}, ig = s.ig || {};
+    const v = (st.videos || []).filter((x) => x.creatorId === c.id), wk = v.filter((x) => x.date >= ws), td = v.filter((x) => x.date === today);
+    const sumV = (a) => a.reduce((n, x) => n + (Number(x.views) || 0), 0);
+    return {
+      id: c.id, name: c.name, status: c.status, niche: c.niche, onboarded: c.onboarded, postingStart: c.postingStart, videosPerDay: Number(c.videosPerDay) || 2,
+      instagram: c.instagram ? { handle: c.instagram, url: 'https://www.instagram.com/' + c.instagram + '/', followers: ig.followers ?? null, following: ig.following ?? null, posts: ig.posts ?? null, pic: ig.pic || '', updated: ig.lastFetched || null } : null,
+      youtube: c.youtube ? { url: /^https:/.test(c.youtube) ? c.youtube : 'https://www.youtube.com/' + c.youtube.replace(/^@?/, '@'), title: s.yt?.title || '' } : null,
+      videos: { total: v.length, week: wk.length, today: td.length, views: sumV(v), weekViews: sumV(wk) },
+      followerHistory: (st.snapshots || []).filter((x) => x.creatorId === c.id && x.platform === 'Instagram').sort((a, b) => a.date.localeCompare(b.date)).slice(-14),
+    };
+  });
+  const names = Object.fromEntries(creators.map((c) => [c.id, c.name]));
+  const videos = (st.videos || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 60).map((x) => ({ ...x, creatorName: names[x.creatorId] || '' }));
+  return { today, creators: cs, videos, updatedAt: st.updatedAt };
+}
+async function load() {
+  try {
+    const q = '?t=' + Date.now();
+    const [c, s] = await Promise.all([fetch('creators.json' + q, { cache: 'no-store' }), fetch('state.json' + q, { cache: 'no-store' })]);
+    if (!c.ok || !s.ok) throw new Error('HTTP');
+    render(build(await c.json(), await s.json()));
+    $('#err').style.display = 'none';
+  } catch (e) {
+    $('#err').textContent = 'Could not refresh just now. Retrying in a minute.';
+    $('#err').style.display = 'block';
+  }
+}
+load(); setInterval(load, 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+})();
+</script>
+</body>
+</html>

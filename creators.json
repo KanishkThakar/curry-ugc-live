@@ -1,0 +1,46 @@
+[
+  {
+    "id": "CUR-002",
+    "name": "Harshita (unscrolls)",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-11-22",
+    "postingStart": "2026-11-27",
+    "videosPerDay": 2,
+    "instagram": "harshita.unscrolls",
+    "youtube": "https://youtube.com/@harshita.unscrolls"
+  },
+  {
+    "id": "CUR-003",
+    "name": "Deepakshi",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-11-22",
+    "postingStart": "2026-11-27",
+    "videosPerDay": 2,
+    "instagram": "",
+    "youtube": ""
+  },
+  {
+    "id": "CUR-004",
+    "name": "Widhi",
+    "status": "Contacted",
+    "niche": "",
+    "onboarded": "2026-11-24",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "",
+    "youtube": ""
+  },
+  {
+    "id": "CUR-005",
+    "name": "Kashish Panchal",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-11-24",
+    "postingStart": "2026-11-27",
+    "videosPerDay": 2,
+    "instagram": "kashish.askswhy",
+    "youtube": ""
+  }
+]
