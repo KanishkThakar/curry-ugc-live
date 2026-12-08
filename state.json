@@ -74,7 +74,14 @@
    "likes": 20,
    "comments": 0,
    "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
-   "placeholder": false
+   "placeholder": false,
+   "updated": "2026-12-08T15:40:11.488Z",
+   "history": [
+    {
+     "t": "2026-12-08T15:40:11.488Z",
+     "v": 1407
+    }
+   ]
   },
   {
    "id": "Instagram:DgaoJS9yWmD",
@@ -144,7 +151,14 @@
    "likes": 4,
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
-   "placeholder": false
+   "placeholder": false,
+   "updated": "2026-12-08T15:40:11.488Z",
+   "history": [
+    {
+     "t": "2026-12-08T15:40:11.488Z",
+     "v": 45
+    }
+   ]
   },
   {
    "id": "Instagram:DgUf-3YzezC",
@@ -214,7 +228,14 @@
    "likes": 7,
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
-   "placeholder": false
+   "placeholder": false,
+   "updated": "2026-12-08T15:40:11.488Z",
+   "history": [
+    {
+     "t": "2026-12-08T15:40:11.488Z",
+     "v": 1358
+    }
+   ]
   }
  ],
  "snapshots": [
@@ -375,6 +396,6 @@
    "followers": 12
   }
  ],
- "updatedAt": "2026-12-08T15:39:56.741Z",
+ "updatedAt": "2026-12-08T15:40:14.096Z",
  "lastCounts": "2026-12-08T15:39:47.810Z"
 }
