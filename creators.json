@@ -31,5 +31,16 @@
     "videosPerDay": 2,
     "instagram": "kashish.askswhy",
     "youtube": ""
+  },
+  {
+    "id": "CUR-006",
+    "name": "Purvi",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-09",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "purvi.askswhy",
+    "youtube": "https://youtube.com/@purvi.askswhy"
   }
 ]
