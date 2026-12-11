@@ -80,6 +80,26 @@
    "updated": "2026-12-11T12:23:38.655Z"
   },
   {
+   "id": "YouTube:G7VOmRI9JLc",
+   "date": "2026-12-11",
+   "creatorId": "CUR-006",
+   "platform": "YouTube",
+   "link": "https://www.youtube.com/shorts/G7VOmRI9JLc",
+   "topic": "😅😅",
+   "format": "Short",
+   "views": 162,
+   "likes": 3,
+   "comments": 0,
+   "thumb": "https://i4.ytimg.com/vi/G7VOmRI9JLc/hqdefault.jpg",
+   "updated": "2026-12-11T15:11:30.965Z",
+   "history": [
+    {
+     "t": "2026-12-11T15:11:30.965Z",
+     "v": 162
+    }
+   ]
+  },
+  {
    "id": "Instagram:DgxosOvImWA",
    "date": "2026-12-10",
    "creatorId": "CUR-002",
@@ -486,11 +506,11 @@
    "topic": "It’s getting worse and I’m a part of it🥲 #chatgpt #brainrot #ai #studytok #curry",
    "format": "Short",
    "views": 1407,
-   "likes": 20,
+   "likes": 21,
    "comments": 0,
    "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-11T10:07:46.480Z",
+   "updated": "2026-12-11T15:11:30.788Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -538,6 +558,10 @@
     },
     {
      "t": "2026-12-11T10:07:46.480Z",
+     "v": 1407
+    },
+    {
+     "t": "2026-12-11T15:11:30.788Z",
      "v": 1407
     }
    ]
@@ -743,7 +767,7 @@
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-11T10:07:46.480Z",
+   "updated": "2026-12-11T15:11:30.788Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -791,6 +815,10 @@
     },
     {
      "t": "2026-12-11T10:07:46.480Z",
+     "v": 45
+    },
+    {
+     "t": "2026-12-11T15:11:30.788Z",
      "v": 45
     }
    ]
@@ -996,7 +1024,7 @@
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-11T10:07:46.480Z",
+   "updated": "2026-12-11T15:11:30.788Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -1044,6 +1072,10 @@
     },
     {
      "t": "2026-12-11T10:07:46.480Z",
+     "v": 1359
+    },
+    {
+     "t": "2026-12-11T15:11:30.788Z",
      "v": 1359
     }
    ]
@@ -1249,7 +1281,7 @@
    "followers": 0
   }
  ],
- "updatedAt": "2026-12-11T14:44:51.271Z",
+ "updatedAt": "2026-12-11T15:11:31.289Z",
  "lastCounts": "2026-12-11T14:44:50.829Z",
  "lastApify": "2026-12-11T10:07:45.653Z"
 }
