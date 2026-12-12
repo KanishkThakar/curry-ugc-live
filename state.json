@@ -72,11 +72,11 @@
    "link": "https://www.youtube.com/shorts/G7VOmRI9JLc",
    "topic": "😅😅",
    "format": "Short",
-   "views": 877,
+   "views": 968,
    "likes": 4,
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/G7VOmRI9JLc/hqdefault.jpg",
-   "updated": "2026-12-12T04:44:13.776Z",
+   "updated": "2026-12-12T09:38:10.989Z",
    "history": [
     {
      "t": "2026-12-11T15:11:30.965Z",
@@ -93,6 +93,10 @@
     {
      "t": "2026-12-12T04:44:13.776Z",
      "v": 877
+    },
+    {
+     "t": "2026-12-12T09:38:10.989Z",
+     "v": 968
     }
    ]
   },
@@ -645,7 +649,7 @@
    "comments": 0,
    "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-12T04:44:13.619Z",
+   "updated": "2026-12-12T09:38:10.849Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -709,6 +713,10 @@
     },
     {
      "t": "2026-12-12T04:44:13.619Z",
+     "v": 1408
+    },
+    {
+     "t": "2026-12-12T09:38:10.849Z",
      "v": 1408
     }
    ]
@@ -962,7 +970,7 @@
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-12T04:44:13.619Z",
+   "updated": "2026-12-12T09:38:10.849Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -1026,6 +1034,10 @@
     },
     {
      "t": "2026-12-12T04:44:13.619Z",
+     "v": 46
+    },
+    {
+     "t": "2026-12-12T09:38:10.849Z",
      "v": 46
     }
    ]
@@ -1279,7 +1291,7 @@
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-12T04:44:13.619Z",
+   "updated": "2026-12-12T09:38:10.849Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -1343,6 +1355,10 @@
     },
     {
      "t": "2026-12-12T04:44:13.619Z",
+     "v": 1361
+    },
+    {
+     "t": "2026-12-12T09:38:10.849Z",
      "v": 1361
     }
    ]
@@ -1566,7 +1582,7 @@
    "followers": 0
   }
  ],
- "updatedAt": "2026-12-12T09:23:43.544Z",
+ "updatedAt": "2026-12-12T09:38:10.989Z",
  "lastCounts": "2026-12-12T09:23:43.543Z",
  "lastApify": "2026-12-12T04:44:12.941Z"
 }
