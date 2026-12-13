@@ -124,11 +124,11 @@
    "link": "https://www.youtube.com/shorts/F5s3bjSDQqA",
    "topic": "I was 8x off. what was your guess? #blinkit #zepto #quickcommerce #curry.",
    "format": "Short",
-   "views": 1370,
+   "views": 1375,
    "likes": 0,
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/F5s3bjSDQqA/hqdefault.jpg",
-   "updated": "2026-12-12T23:13:56.739Z",
+   "updated": "2026-12-13T04:30:56.387Z",
    "history": [
     {
      "t": "2026-12-12T17:04:46.203Z",
@@ -137,6 +137,10 @@
     {
      "t": "2026-12-12T23:13:56.739Z",
      "v": 1370
+    },
+    {
+     "t": "2026-12-13T04:30:56.387Z",
+     "v": 1375
     }
    ]
   },
@@ -152,7 +156,7 @@
    "likes": 4,
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/G7VOmRI9JLc/hqdefault.jpg",
-   "updated": "2026-12-12T23:13:56.739Z",
+   "updated": "2026-12-13T04:30:56.388Z",
    "history": [
     {
      "t": "2026-12-11T15:11:30.965Z",
@@ -184,6 +188,10 @@
     },
     {
      "t": "2026-12-12T23:13:56.739Z",
+     "v": 1092
+    },
+    {
+     "t": "2026-12-13T04:30:56.388Z",
      "v": 1092
     }
    ]
@@ -857,7 +865,7 @@
    "comments": 0,
    "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-12T23:13:56.540Z",
+   "updated": "2026-12-13T04:30:55.716Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -937,6 +945,10 @@
     },
     {
      "t": "2026-12-12T23:13:56.540Z",
+     "v": 1408
+    },
+    {
+     "t": "2026-12-13T04:30:55.716Z",
      "v": 1408
     }
    ]
@@ -1238,7 +1250,7 @@
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-12T23:13:56.540Z",
+   "updated": "2026-12-13T04:30:55.716Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -1318,6 +1330,10 @@
     },
     {
      "t": "2026-12-12T23:13:56.540Z",
+     "v": 46
+    },
+    {
+     "t": "2026-12-13T04:30:55.716Z",
      "v": 46
     }
    ]
@@ -1619,7 +1635,7 @@
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-12T23:13:56.540Z",
+   "updated": "2026-12-13T04:30:55.716Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -1699,6 +1715,10 @@
     },
     {
      "t": "2026-12-12T23:13:56.540Z",
+     "v": 1362
+    },
+    {
+     "t": "2026-12-13T04:30:55.716Z",
      "v": 1362
     }
    ]
@@ -1940,7 +1960,7 @@
    "followers": 0
   }
  ],
- "updatedAt": "2026-12-13T04:22:52.122Z",
+ "updatedAt": "2026-12-13T04:30:56.388Z",
  "lastCounts": "2026-12-13T04:22:50.215Z",
  "lastApify": "2026-12-12T23:13:53.829Z"
 }
