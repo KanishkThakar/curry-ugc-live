@@ -1,2350 +1,2336 @@
 {
- "creators": {
-  "CUR-002": {
-   "ig": {
-    "followers": 35,
-    "following": 44,
-    "posts": 10,
-    "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/954482833_18124976956859948_9080531450222054655_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GJFA5DgsZhMNkmRAAP_MP0Y_hwR_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dYUbf4u3rcQQ7kNvwG3EveP&_nc_oc=Ado8GwMuy3awWJ5BamG_19RBobhyFR358QcROwK46A9f8NO4dx0h6bXzMxSvY36U8L95Z9SoFLi1EscyEly7HuMz&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=AFX5WRxzjpHqUikpddlNWA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWCmlyMfwlZsGFKdAuM44TAnXAQC9mbeNShnzOSBA2vWQ&oe=6B247A5A",
-    "fullName": "",
-    "lastFetched": "2026-12-13T15:16:51.339Z",
-    "picFile": "thumbs/pic_CUR-002.jpg",
-    "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/954482833_18124976956859948_9080531450222054655_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GJFA5DgsZhMNkmRAAP_MP0Y_hwR_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dYUbf4u3rcQQ7kNvwG3EveP&_nc_oc=Ado8GwMuy3awWJ5BamG_19RBobhyFR358QcROwK46A9f8NO4dx0h6bXzMxSvY36U8L95Z9SoFLi1EscyEly7HuMz&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=AFX5WRxzjpHqUikpddlNWA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWCmlyMfwlZsGFKdAuM44TAnXAQC9mbeNShnzOSBA2vWQ&oe=6B247A5A"
-   },
-   "yt": {
-    "channelId": "UCw4s_M2zXDfEcy14raQQXiQ",
-    "title": "Harshita Madan"
-   }
-  },
-  "CUR-004": {
-   "ig": {
-    "followers": null,
-    "following": null,
-    "posts": null,
-    "pic": null,
-    "fullName": null,
-    "lastFetched": null
-   },
-   "yt": {
-    "channelId": null,
-    "title": null
-   }
-  },
-  "CUR-005": {
-   "ig": {
-    "followers": 22,
-    "following": 39,
-    "posts": 9,
-    "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/926126295_17877550314662450_9222745617136939207_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GNeQMzcyqvWLiYM-AMfwPEtGxv1-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=17R1rKRGxFoQ7kNvwFux0tu&_nc_oc=AdolUa2A4kPmGnTa9BIpmKK5Pto6XqcPh3lUCnMYuZg37wHNb1EeK63-FAQEZVK0xGWjZp_bC3706d5tFfZ8rmhe&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HCpfS5177KTjlH4InwBKPA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUXr8OdRP32dp-djz1XO2Vz2E9tsCyptztQFLM7tAWw7w&oe=6B24711F",
-    "fullName": "Kashish",
-    "lastFetched": "2026-12-13T15:16:54.418Z",
-    "picFile": "thumbs/pic_CUR-005.jpg",
-    "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/926126295_17877550314662450_9222745617136939207_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GNeQMzcyqvWLiYM-AMfwPEtGxv1-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=17R1rKRGxFoQ7kNvwFux0tu&_nc_oc=AdolUa2A4kPmGnTa9BIpmKK5Pto6XqcPh3lUCnMYuZg37wHNb1EeK63-FAQEZVK0xGWjZp_bC3706d5tFfZ8rmhe&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HCpfS5177KTjlH4InwBKPA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUXr8OdRP32dp-djz1XO2Vz2E9tsCyptztQFLM7tAWw7w&oe=6B24711F"
-   },
-   "yt": {
-    "channelId": null,
-    "title": null
-   }
-  },
-  "CUR-006": {
-   "ig": {
-    "followers": 0,
-    "following": 0,
-    "posts": 2,
-    "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/946823367_17900508330456565_5753261634200716120_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GMdgbzj19VXgapg-AFjDamb5sNdPbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0FPUh78zSpAQ7kNvwHOW98u&_nc_oc=AdqeVrQRctFIQO243jZY8NNCOXuiRnNJOE78Bmu_qFp4ZdsHK_Kdz8e-hDXjzngve7PUzpB-9wijunOiamZXVjqE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e8RAyTL13yV9_DeWlipunA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUSnuUriCSp7Cxv6MoaEuQ8I-2zYIp95mpJbq1OfeM-qA&oe=6B246D85",
-    "fullName": "Purvi | Decoding AI",
-    "lastFetched": "2026-12-13T15:16:57.756Z",
-    "picFile": "thumbs/pic_CUR-006.jpg",
-    "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/946823367_17900508330456565_5753261634200716120_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GMdgbzj19VXgapg-AFjDamb5sNdPbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0FPUh78zSpAQ7kNvwHOW98u&_nc_oc=AdqeVrQRctFIQO243jZY8NNCOXuiRnNJOE78Bmu_qFp4ZdsHK_Kdz8e-hDXjzngve7PUzpB-9wijunOiamZXVjqE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e8RAyTL13yV9_DeWlipunA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUSnuUriCSp7Cxv6MoaEuQ8I-2zYIp95mpJbq1OfeM-qA&oe=6B246D85"
-   },
-   "yt": {
-    "channelId": "UCLsW3LbGa-VWE4FIdKyUzNg",
-    "title": "Purvi.AsksWhy"
-   }
-  },
-  "CUR-008": {
-   "ig": {
-    "followers": 0,
-    "following": 0,
-    "posts": 0,
-    "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/953286190_18004337453840600_6746980905405540825_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GC7_0TjYOFp62fY-ANlpCu1iF6JdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=cGElC95y7PoQ7kNvwE08dBr&_nc_oc=AdqQfgOsLsoUCJUxeh5Cioo1M-10plVIW7BprYqHyv7BsP9cbbgHZFz-wnDT_v0wndKVdu2TOMzH8jkcf9tljgkf&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=E64luuqtSpCLPcyuPDi48A&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWgDmWZq9G7L3tbY1HSk64PakEELKz2E7cxG89cPKHapg&oe=6B249649",
-    "fullName": "",
-    "lastFetched": "2026-12-13T15:17:00.836Z",
-    "picFile": "thumbs/pic_CUR-008.jpg",
-    "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/953286190_18004337453840600_6746980905405540825_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GC7_0TjYOFp62fY-ANlpCu1iF6JdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=cGElC95y7PoQ7kNvwE08dBr&_nc_oc=AdqQfgOsLsoUCJUxeh5Cioo1M-10plVIW7BprYqHyv7BsP9cbbgHZFz-wnDT_v0wndKVdu2TOMzH8jkcf9tljgkf&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=E64luuqtSpCLPcyuPDi48A&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWgDmWZq9G7L3tbY1HSk64PakEELKz2E7cxG89cPKHapg&oe=6B249649"
-   }
-  },
-  "CUR-009": {
-   "ig": {
-    "followers": 0,
-    "following": 3,
-    "posts": 0,
-    "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/958424075_17903605152415538_2162192203022208945_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GAtkIDky-07pO5s-ALEPQlVapgEebmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=SrbMAeKXzOQQ7kNvwHRVdJ2&_nc_oc=AdqNydhq6udyYlsJB7y8wmm_O5FJg-IKEM7Ha4rmzk3F2ZwEPjmO87C3gh9EKGPdfBQSlinLkaJLsWunrqxODq_z&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e9HozRXAJZado900iOg-Ig&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVdDzWoEVSKhwI1LJIH-l2csmIAPtFbUmBUVclgtYSqDA&oe=6B248BB9",
-    "fullName": "",
-    "lastFetched": "2026-12-13T15:17:03.746Z",
-    "picFile": "thumbs/pic_CUR-009.jpg",
-    "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/958424075_17903605152415538_2162192203022208945_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GAtkIDky-07pO5s-ALEPQlVapgEebmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=SrbMAeKXzOQQ7kNvwHRVdJ2&_nc_oc=AdqNydhq6udyYlsJB7y8wmm_O5FJg-IKEM7Ha4rmzk3F2ZwEPjmO87C3gh9EKGPdfBQSlinLkaJLsWunrqxODq_z&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e9HozRXAJZado900iOg-Ig&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVdDzWoEVSKhwI1LJIH-l2csmIAPtFbUmBUVclgtYSqDA&oe=6B248BB9"
-   }
-  },
-  "CUR-010": {
-   "ig": {
-    "followers": 0,
-    "following": 0,
-    "posts": 0,
-    "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/958164227_18136670020773719_3022872908541771397_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GANtHDlXJ-_NNG9AAIW_yPrkZvMpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=snuOU_CXc5UQ7kNvwHiAIB-&_nc_oc=Adqx3vGHgUkI8gkNwW2KXwCcGRfYZniSVmaflwH7rAkNzBuHp7hNX3Orf_yIXSlpDrZBTk1cti7NQcd0T1e675IM&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=v1ap0T1ZdMvnGnE7HIwhhQ&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUzXzWBpaAtUl2MBEiRT35rOl5qcJu5mp3HjxovK49ZWw&oe=6B2499FB",
-    "fullName": "",
-    "lastFetched": "2026-12-13T15:17:06.938Z",
-    "picFile": "thumbs/pic_CUR-010.jpg",
-    "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/958164227_18136670020773719_3022872908541771397_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GANtHDlXJ-_NNG9AAIW_yPrkZvMpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=snuOU_CXc5UQ7kNvwHiAIB-&_nc_oc=Adqx3vGHgUkI8gkNwW2KXwCcGRfYZniSVmaflwH7rAkNzBuHp7hNX3Orf_yIXSlpDrZBTk1cti7NQcd0T1e675IM&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=v1ap0T1ZdMvnGnE7HIwhhQ&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUzXzWBpaAtUl2MBEiRT35rOl5qcJu5mp3HjxovK49ZWw&oe=6B2499FB"
-   },
-   "yt": {
-    "channelId": "UC1k5tVwxWVcchO0i_2ZOOJQ",
-    "title": "Sneha"
-   }
-  }
- },
- "videos": [
-  {
-   "id": "Instagram:Dg4X_9gowua",
-   "date": "2026-12-13",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/Dg4X_9gowua/",
-   "topic": "how did i never realize loll",
-   "format": "Reel",
-   "views": 1460,
-   "likes": 24,
-   "comments": 0,
-   "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952285702_18125724727859948_2629445754337552391_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTA5MzQxNTI2MjM1ODQyNjE4MTI1NzI0NzI0ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=-zGmIW3naIoQ7kNvwGn7r7W&_nc_oc=Adp0ZHzLSD08wOCRztsgooRQC__RKpPUKxDoxI8FMQvemjO8Nwnwd0p-yg9JRxJbXj0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=0xMq0gKUZ2yvNd1J3QZRLQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUtRQn4B6XrEvtCSQoQ7cHcHuRYwL0he6mXTPQ175vfwg&oe=6B2481AE",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1292
+  "creators": {
+    "CUR-002": {
+      "ig": {
+        "followers": 35,
+        "following": 44,
+        "posts": 10,
+        "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/954482833_18124976956859948_9080531450222054655_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GJFA5DgsZhMNkmRAAP_MP0Y_hwR_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dYUbf4u3rcQQ7kNvwG3EveP&_nc_oc=Ado8GwMuy3awWJ5BamG_19RBobhyFR358QcROwK46A9f8NO4dx0h6bXzMxSvY36U8L95Z9SoFLi1EscyEly7HuMz&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=AFX5WRxzjpHqUikpddlNWA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWCmlyMfwlZsGFKdAuM44TAnXAQC9mbeNShnzOSBA2vWQ&oe=6B247A5A",
+        "fullName": "",
+        "lastFetched": "2026-12-13T15:16:51.339Z",
+        "picFile": "thumbs/pic_CUR-002.jpg",
+        "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/954482833_18124976956859948_9080531450222054655_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GJFA5DgsZhMNkmRAAP_MP0Y_hwR_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dYUbf4u3rcQQ7kNvwG3EveP&_nc_oc=Ado8GwMuy3awWJ5BamG_19RBobhyFR358QcROwK46A9f8NO4dx0h6bXzMxSvY36U8L95Z9SoFLi1EscyEly7HuMz&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=AFX5WRxzjpHqUikpddlNWA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWCmlyMfwlZsGFKdAuM44TAnXAQC9mbeNShnzOSBA2vWQ&oe=6B247A5A"
+      },
+      "yt": {
+        "channelId": "UCw4s_M2zXDfEcy14raQQXiQ",
+        "title": "Harshita Madan"
+      }
     },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1460
+    "CUR-005": {
+      "ig": {
+        "followers": 22,
+        "following": 39,
+        "posts": 9,
+        "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/926126295_17877550314662450_9222745617136939207_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GNeQMzcyqvWLiYM-AMfwPEtGxv1-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=17R1rKRGxFoQ7kNvwFux0tu&_nc_oc=AdolUa2A4kPmGnTa9BIpmKK5Pto6XqcPh3lUCnMYuZg37wHNb1EeK63-FAQEZVK0xGWjZp_bC3706d5tFfZ8rmhe&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HCpfS5177KTjlH4InwBKPA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUXr8OdRP32dp-djz1XO2Vz2E9tsCyptztQFLM7tAWw7w&oe=6B24711F",
+        "fullName": "Kashish",
+        "lastFetched": "2026-12-13T15:16:54.418Z",
+        "picFile": "thumbs/pic_CUR-005.jpg",
+        "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/926126295_17877550314662450_9222745617136939207_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&ig_cache_key=GNeQMzcyqvWLiYM-AMfwPEtGxv1-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=17R1rKRGxFoQ7kNvwFux0tu&_nc_oc=AdolUa2A4kPmGnTa9BIpmKK5Pto6XqcPh3lUCnMYuZg37wHNb1EeK63-FAQEZVK0xGWjZp_bC3706d5tFfZ8rmhe&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=HCpfS5177KTjlH4InwBKPA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUXr8OdRP32dp-djz1XO2Vz2E9tsCyptztQFLM7tAWw7w&oe=6B24711F"
+      },
+      "yt": {
+        "channelId": null,
+        "title": null
+      }
+    },
+    "CUR-006": {
+      "ig": {
+        "followers": 0,
+        "following": 0,
+        "posts": 2,
+        "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/946823367_17900508330456565_5753261634200716120_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GMdgbzj19VXgapg-AFjDamb5sNdPbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0FPUh78zSpAQ7kNvwHOW98u&_nc_oc=AdqeVrQRctFIQO243jZY8NNCOXuiRnNJOE78Bmu_qFp4ZdsHK_Kdz8e-hDXjzngve7PUzpB-9wijunOiamZXVjqE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e8RAyTL13yV9_DeWlipunA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUSnuUriCSp7Cxv6MoaEuQ8I-2zYIp95mpJbq1OfeM-qA&oe=6B246D85",
+        "fullName": "Purvi | Decoding AI",
+        "lastFetched": "2026-12-13T15:16:57.756Z",
+        "picFile": "thumbs/pic_CUR-006.jpg",
+        "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/946823367_17900508330456565_5753261634200716120_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GMdgbzj19VXgapg-AFjDamb5sNdPbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0FPUh78zSpAQ7kNvwHOW98u&_nc_oc=AdqeVrQRctFIQO243jZY8NNCOXuiRnNJOE78Bmu_qFp4ZdsHK_Kdz8e-hDXjzngve7PUzpB-9wijunOiamZXVjqE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e8RAyTL13yV9_DeWlipunA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUSnuUriCSp7Cxv6MoaEuQ8I-2zYIp95mpJbq1OfeM-qA&oe=6B246D85"
+      },
+      "yt": {
+        "channelId": "UCLsW3LbGa-VWE4FIdKyUzNg",
+        "title": "Purvi.AsksWhy"
+      }
+    },
+    "CUR-008": {
+      "ig": {
+        "followers": 0,
+        "following": 0,
+        "posts": 0,
+        "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/953286190_18004337453840600_6746980905405540825_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GC7_0TjYOFp62fY-ANlpCu1iF6JdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=cGElC95y7PoQ7kNvwE08dBr&_nc_oc=AdqQfgOsLsoUCJUxeh5Cioo1M-10plVIW7BprYqHyv7BsP9cbbgHZFz-wnDT_v0wndKVdu2TOMzH8jkcf9tljgkf&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=E64luuqtSpCLPcyuPDi48A&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWgDmWZq9G7L3tbY1HSk64PakEELKz2E7cxG89cPKHapg&oe=6B249649",
+        "fullName": "",
+        "lastFetched": "2026-12-13T15:17:00.836Z",
+        "picFile": "thumbs/pic_CUR-008.jpg",
+        "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/953286190_18004337453840600_6746980905405540825_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GC7_0TjYOFp62fY-ANlpCu1iF6JdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=cGElC95y7PoQ7kNvwE08dBr&_nc_oc=AdqQfgOsLsoUCJUxeh5Cioo1M-10plVIW7BprYqHyv7BsP9cbbgHZFz-wnDT_v0wndKVdu2TOMzH8jkcf9tljgkf&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=E64luuqtSpCLPcyuPDi48A&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWgDmWZq9G7L3tbY1HSk64PakEELKz2E7cxG89cPKHapg&oe=6B249649"
+      }
+    },
+    "CUR-009": {
+      "ig": {
+        "followers": 0,
+        "following": 3,
+        "posts": 0,
+        "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/958424075_17903605152415538_2162192203022208945_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GAtkIDky-07pO5s-ALEPQlVapgEebmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=SrbMAeKXzOQQ7kNvwHRVdJ2&_nc_oc=AdqNydhq6udyYlsJB7y8wmm_O5FJg-IKEM7Ha4rmzk3F2ZwEPjmO87C3gh9EKGPdfBQSlinLkaJLsWunrqxODq_z&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e9HozRXAJZado900iOg-Ig&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVdDzWoEVSKhwI1LJIH-l2csmIAPtFbUmBUVclgtYSqDA&oe=6B248BB9",
+        "fullName": "",
+        "lastFetched": "2026-12-13T15:17:03.746Z",
+        "picFile": "thumbs/pic_CUR-009.jpg",
+        "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/958424075_17903605152415538_2162192203022208945_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GAtkIDky-07pO5s-ALEPQlVapgEebmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=SrbMAeKXzOQQ7kNvwHRVdJ2&_nc_oc=AdqNydhq6udyYlsJB7y8wmm_O5FJg-IKEM7Ha4rmzk3F2ZwEPjmO87C3gh9EKGPdfBQSlinLkaJLsWunrqxODq_z&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=e9HozRXAJZado900iOg-Ig&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVdDzWoEVSKhwI1LJIH-l2csmIAPtFbUmBUVclgtYSqDA&oe=6B248BB9"
+      }
+    },
+    "CUR-010": {
+      "ig": {
+        "followers": 0,
+        "following": 0,
+        "posts": 0,
+        "pic": "https://scontent.cdninstagram.com/v/t51.82787-19/958164227_18136670020773719_3022872908541771397_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GANtHDlXJ-_NNG9AAIW_yPrkZvMpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=snuOU_CXc5UQ7kNvwHiAIB-&_nc_oc=Adqx3vGHgUkI8gkNwW2KXwCcGRfYZniSVmaflwH7rAkNzBuHp7hNX3Orf_yIXSlpDrZBTk1cti7NQcd0T1e675IM&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=v1ap0T1ZdMvnGnE7HIwhhQ&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUzXzWBpaAtUl2MBEiRT35rOl5qcJu5mp3HjxovK49ZWw&oe=6B2499FB",
+        "fullName": "",
+        "lastFetched": "2026-12-13T15:17:06.938Z",
+        "picFile": "thumbs/pic_CUR-010.jpg",
+        "picSrc": "https://scontent.cdninstagram.com/v/t51.82787-19/958164227_18136670020773719_3022872908541771397_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GANtHDlXJ-_NNG9AAIW_yPrkZvMpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=snuOU_CXc5UQ7kNvwHiAIB-&_nc_oc=Adqx3vGHgUkI8gkNwW2KXwCcGRfYZniSVmaflwH7rAkNzBuHp7hNX3Orf_yIXSlpDrZBTk1cti7NQcd0T1e675IM&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=v1ap0T1ZdMvnGnE7HIwhhQ&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUzXzWBpaAtUl2MBEiRT35rOl5qcJu5mp3HjxovK49ZWw&oe=6B2499FB"
+      },
+      "yt": {
+        "channelId": "UC1k5tVwxWVcchO0i_2ZOOJQ",
+        "title": "Sneha"
+      }
     }
-   ],
-   "thumbFile": "thumbs/Instagram_Dg4X_9gowua.jpg",
-   "thumbSrc": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952285702_18125724727859948_2629445754337552391_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTA5MzQxNTI2MjM1ODQyNjE4MTI1NzI0NzI0ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=-zGmIW3naIoQ7kNvwGn7r7W&_nc_oc=Adp0ZHzLSD08wOCRztsgooRQC__RKpPUKxDoxI8FMQvemjO8Nwnwd0p-yg9JRxJbXj0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=0xMq0gKUZ2yvNd1J3QZRLQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUtRQn4B6XrEvtCSQoQ7cHcHuRYwL0he6mXTPQ175vfwg&oe=6B2481AE"
   },
-  {
-   "id": "Instagram:Dg2a7O4zqAO",
-   "date": "2026-12-12",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/Dg2a7O4zqAO/",
-   "topic": "knowing ≠ thinking",
-   "format": "Reel",
-   "views": 1396,
-   "likes": 42,
-   "comments": 4,
-   "thumb": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/958103514_18125506792859948_5483681787618434042_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU0MzMzNDUxMDIwNjk5MDE4MTI1NTA2Nzg2ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RP9Hg2cpF28Q7kNvwG4Cf_x&_nc_oc=AdoWoqjRIlgz1puaP-bES9hN_K9lFd3dlATN8x_VNglPSYofbex33AjIAFb5FUOJ0FE&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=O8Khr0ugCm4EsSISIET40g&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUEuHi9oAh8dNUPbm_d2AK0ZMaAL8JqCKtQaiqeTlkt_g&oe=6B249EE9",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
+  "videos": [
     {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 415
+      "id": "Instagram:Dg4X_9gowua",
+      "date": "2026-12-13",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/Dg4X_9gowua/",
+      "topic": "how did i never realize loll",
+      "format": "Reel",
+      "views": 1460,
+      "likes": 24,
+      "comments": 0,
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952285702_18125724727859948_2629445754337552391_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTA5MzQxNTI2MjM1ODQyNjE4MTI1NzI0NzI0ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=-zGmIW3naIoQ7kNvwGn7r7W&_nc_oc=Adp0ZHzLSD08wOCRztsgooRQC__RKpPUKxDoxI8FMQvemjO8Nwnwd0p-yg9JRxJbXj0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=0xMq0gKUZ2yvNd1J3QZRLQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUtRQn4B6XrEvtCSQoQ7cHcHuRYwL0he6mXTPQ175vfwg&oe=6B2481AE",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1292
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1460
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_Dg4X_9gowua.jpg",
+      "thumbSrc": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952285702_18125724727859948_2629445754337552391_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTA5MzQxNTI2MjM1ODQyNjE4MTI1NzI0NzI0ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=-zGmIW3naIoQ7kNvwGn7r7W&_nc_oc=Adp0ZHzLSD08wOCRztsgooRQC__RKpPUKxDoxI8FMQvemjO8Nwnwd0p-yg9JRxJbXj0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=0xMq0gKUZ2yvNd1J3QZRLQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUtRQn4B6XrEvtCSQoQ7cHcHuRYwL0he6mXTPQ175vfwg&oe=6B2481AE"
     },
     {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 728
+      "id": "Instagram:Dg2a7O4zqAO",
+      "date": "2026-12-12",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/Dg2a7O4zqAO/",
+      "topic": "knowing ≠ thinking",
+      "format": "Reel",
+      "views": 1396,
+      "likes": 42,
+      "comments": 4,
+      "thumb": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/958103514_18125506792859948_5483681787618434042_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU0MzMzNDUxMDIwNjk5MDE4MTI1NTA2Nzg2ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RP9Hg2cpF28Q7kNvwG4Cf_x&_nc_oc=AdoWoqjRIlgz1puaP-bES9hN_K9lFd3dlATN8x_VNglPSYofbex33AjIAFb5FUOJ0FE&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=O8Khr0ugCm4EsSISIET40g&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUEuHi9oAh8dNUPbm_d2AK0ZMaAL8JqCKtQaiqeTlkt_g&oe=6B249EE9",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 415
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 728
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 930
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1215
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1396
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_Dg2a7O4zqAO.jpg",
+      "thumbSrc": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/958103514_18125506792859948_5483681787618434042_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU0MzMzNDUxMDIwNjk5MDE4MTI1NTA2Nzg2ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RP9Hg2cpF28Q7kNvwG4Cf_x&_nc_oc=AdoWoqjRIlgz1puaP-bES9hN_K9lFd3dlATN8x_VNglPSYofbex33AjIAFb5FUOJ0FE&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=O8Khr0ugCm4EsSISIET40g&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUEuHi9oAh8dNUPbm_d2AK0ZMaAL8JqCKtQaiqeTlkt_g&oe=6B249EE9"
     },
     {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 930
+      "id": "Instagram:Dg2gzdvyM6a",
+      "date": "2026-12-12",
+      "creatorId": "CUR-006",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/Dg2gzdvyM6a/",
+      "topic": "I was 8x off. what was your guess? ",
+      "format": "Reel",
+      "views": 243,
+      "likes": 7,
+      "comments": 1,
+      "thumb": "https://scontent-mia5-1.cdninstagram.com/v/t51.82787-15/957048164_17901689397456565_5391319954991761925_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU2OTE4ODk4ODIxMDg0MjE3OTAxNjg5MzkxNDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rlIl3Lppl-kQ7kNvwGUSpkJ&_nc_oc=AdrE6cLlwSPa2LuqhtM9tK4MX3Ds1gD7u9sF5zJP1R1Z6WZ6qwSVIcK3eUp-wXyxjYc&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=5iUf6XWdFPHuXOguay8NxA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVaX3J-fVwnHlVAhIfe27vOU_PTZObDN3mhQW_-MO32MQ&oe=6B246FFB",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-12T17:04:45.264Z",
+          "v": 228
+        },
+        {
+          "t": "2026-12-12T23:13:53.829Z",
+          "v": 234
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 236
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 243
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 243
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_Dg2gzdvyM6a.jpg",
+      "thumbSrc": "https://scontent-mia5-1.cdninstagram.com/v/t51.82787-15/957048164_17901689397456565_5391319954991761925_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU2OTE4ODk4ODIxMDg0MjE3OTAxNjg5MzkxNDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rlIl3Lppl-kQ7kNvwGUSpkJ&_nc_oc=AdrE6cLlwSPa2LuqhtM9tK4MX3Ds1gD7u9sF5zJP1R1Z6WZ6qwSVIcK3eUp-wXyxjYc&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=5iUf6XWdFPHuXOguay8NxA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVaX3J-fVwnHlVAhIfe27vOU_PTZObDN3mhQW_-MO32MQ&oe=6B246FFB"
     },
     {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1215
+      "id": "YouTube:F5s3bjSDQqA",
+      "date": "2026-12-12",
+      "creatorId": "CUR-006",
+      "platform": "YouTube",
+      "link": "https://www.youtube.com/shorts/F5s3bjSDQqA",
+      "topic": "I was 8x off. what was your guess? #blinkit #zepto #quickcommerce #curry.",
+      "format": "Short",
+      "views": 1377,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i3.ytimg.com/vi/F5s3bjSDQqA/hqdefault.jpg",
+      "updated": "2026-12-13T15:16:02.585Z",
+      "history": [
+        {
+          "t": "2026-12-12T17:04:46.203Z",
+          "v": 188
+        },
+        {
+          "t": "2026-12-12T23:13:56.739Z",
+          "v": 1370
+        },
+        {
+          "t": "2026-12-13T04:30:56.387Z",
+          "v": 1375
+        },
+        {
+          "t": "2026-12-13T05:24:28.118Z",
+          "v": 1375
+        },
+        {
+          "t": "2026-12-13T11:34:49.598Z",
+          "v": 1376
+        },
+        {
+          "t": "2026-12-13T15:16:02.585Z",
+          "v": 1377
+        }
+      ]
     },
     {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1396
+      "id": "YouTube:G7VOmRI9JLc",
+      "date": "2026-12-11",
+      "creatorId": "CUR-006",
+      "platform": "YouTube",
+      "link": "https://www.youtube.com/shorts/G7VOmRI9JLc",
+      "topic": "😅😅",
+      "format": "Short",
+      "views": 1307,
+      "likes": 4,
+      "comments": 0,
+      "thumb": "https://i4.ytimg.com/vi/G7VOmRI9JLc/hqdefault.jpg",
+      "updated": "2026-12-13T15:16:02.585Z",
+      "history": [
+        {
+          "t": "2026-12-11T15:11:30.965Z",
+          "v": 162
+        },
+        {
+          "t": "2026-12-11T16:15:25.404Z",
+          "v": 162
+        },
+        {
+          "t": "2026-12-11T22:36:14.905Z",
+          "v": 580
+        },
+        {
+          "t": "2026-12-12T04:44:13.776Z",
+          "v": 877
+        },
+        {
+          "t": "2026-12-12T09:38:10.989Z",
+          "v": 968
+        },
+        {
+          "t": "2026-12-12T10:56:16.674Z",
+          "v": 968
+        },
+        {
+          "t": "2026-12-12T17:04:46.203Z",
+          "v": 1092
+        },
+        {
+          "t": "2026-12-12T23:13:56.739Z",
+          "v": 1092
+        },
+        {
+          "t": "2026-12-13T04:30:56.388Z",
+          "v": 1092
+        },
+        {
+          "t": "2026-12-13T05:24:28.118Z",
+          "v": 1092
+        },
+        {
+          "t": "2026-12-13T11:34:49.598Z",
+          "v": 1302
+        },
+        {
+          "t": "2026-12-13T15:16:02.585Z",
+          "v": 1307
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgzrT35ygWO",
+      "date": "2026-12-11",
+      "creatorId": "CUR-006",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgzrT35ygWO/",
+      "topic": "😅😅",
+      "format": "Reel",
+      "views": 1973,
+      "likes": 6,
+      "comments": 0,
+      "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958182188_17901350247456565_7060888571387403013_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTc3MDk3MTYzMTU4NDY1NDE3OTAxMzUwMjQ0NDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Q2JCYhGGOS8Q7kNvwGVb2Sm&_nc_oc=AdquHfle-Pzgl8P4XzWr_b3Nmx3xDQJRfTkp-tnfhmYNWduw2lF2_Q_g84y0SfdGElt85b-iAs0lWQ2jLU3sVHzf&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=vJcxwg74ePYJgzKi0I2weA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQX8UT7yn0Lc3GP30ln0EWh2dw-z9gMPQ6noLKZ05gc_hw&oe=6B2489F5",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 1950
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 1959
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 1963
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 1965
+        },
+        {
+          "t": "2026-12-12T17:04:45.264Z",
+          "v": 1969
+        },
+        {
+          "t": "2026-12-12T23:13:53.829Z",
+          "v": 1971
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 1972
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 1973
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1973
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DgzrT35ygWO.jpg",
+      "thumbSrc": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958182188_17901350247456565_7060888571387403013_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTc3MDk3MTYzMTU4NDY1NDE3OTAxMzUwMjQ0NDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Q2JCYhGGOS8Q7kNvwGVb2Sm&_nc_oc=AdquHfle-Pzgl8P4XzWr_b3Nmx3xDQJRfTkp-tnfhmYNWduw2lF2_Q_g84y0SfdGElt85b-iAs0lWQ2jLU3sVHzf&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=vJcxwg74ePYJgzKi0I2weA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQX8UT7yn0Lc3GP30ln0EWh2dw-z9gMPQ6noLKZ05gc_hw&oe=6B2489F5"
+    },
+    {
+      "id": "Instagram:DgxosOvImWA",
+      "date": "2026-12-10",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgxosOvImWA/",
+      "topic": "number 1 surprised me too #brainrot #apps #ranking #curry #fyppppppppppppppppppppppppppppp",
+      "format": "Reel",
+      "views": 1693,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/949967514_18124961434859948_7287124057417985228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5NjUwMTMyMzM3NjAwMDE4MTI0OTYxNDMxODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=QoVS-JvsedcQ7kNvwH8hkvk&_nc_oc=AdoZndT1HiHSPp-PxEYxzF5KNoapvrTcVm-0Ou64oAmNkOF-fgJva2_UHF6J88q-nFcRyr3F88EZ8Z1_q3hVF1Kz&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=7aFcQ1bzPzXVUM1LYCmYLw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHXmbmRSHJeaRQErntoSLS8pjAHqPYQsLVf3mU1ihhzw&oe=6B24908C",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 1556
+        },
+        {
+          "t": "2026-12-11T03:39:29.837Z",
+          "v": 1587
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 1626
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 1626
+        },
+        {
+          "t": "2026-12-11T10:07:45.652Z",
+          "v": 1626
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 1652
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 1658
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 1658
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 1668
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 1675
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 1680
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 1681
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1691
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1693
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DgxosOvImWA.jpg",
+      "thumbSrc": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/949967514_18124961434859948_7287124057417985228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5NjUwMTMyMzM3NjAwMDE4MTI0OTYxNDMxODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=QoVS-JvsedcQ7kNvwH8hkvk&_nc_oc=AdoZndT1HiHSPp-PxEYxzF5KNoapvrTcVm-0Ou64oAmNkOF-fgJva2_UHF6J88q-nFcRyr3F88EZ8Z1_q3hVF1Kz&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=7aFcQ1bzPzXVUM1LYCmYLw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHXmbmRSHJeaRQErntoSLS8pjAHqPYQsLVf3mU1ihhzw&oe=6B24908C"
+    },
+    {
+      "id": "Instagram:DgxnnfvtEfB",
+      "date": "2026-12-10",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgxnnfvtEfB/",
+      "topic": "number 1 surprised me too ",
+      "format": "Reel",
+      "views": 392,
+      "likes": 11,
+      "comments": 1,
+      "thumb": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/945690288_4629901763889376_3098335316898112703_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5MTc3Nzk0MjY1Mjg2NTE1MTM1NzA0OTA2MjUzMzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rw9KQ1lMuyUQ7kNvwE4y-AR&_nc_oc=AdpO1O6-F_b-v4-1AFxpxJgUQ5Xl5t-OQxqs2HNJwV8tZp5LlWUONNuaa7RR4t5_Dbs&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=y_Pjj9ZU1rbAI_iGG2fpZA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWiHXuJNVWIofugB_LH7Jogq6EGh56imOR2EXlIHPWRng&oe=6B248DF9",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 230
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 277
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 338
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 339
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 339
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 372
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 387
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 388
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 389
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 391
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 391
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 391
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 392
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 392
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DgxnnfvtEfB.jpg",
+      "thumbSrc": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/945690288_4629901763889376_3098335316898112703_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5MTc3Nzk0MjY1Mjg2NTE1MTM1NzA0OTA2MjUzMzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rw9KQ1lMuyUQ7kNvwE4y-AR&_nc_oc=AdpO1O6-F_b-v4-1AFxpxJgUQ5Xl5t-OQxqs2HNJwV8tZp5LlWUONNuaa7RR4t5_Dbs&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=y_Pjj9ZU1rbAI_iGG2fpZA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWiHXuJNVWIofugB_LH7Jogq6EGh56imOR2EXlIHPWRng&oe=6B248DF9"
+    },
+    {
+      "id": "Instagram:Dgu7klWzYL-",
+      "date": "2026-12-09",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/Dgu7klWzYL-/",
+      "topic": "recognition is not understanding",
+      "format": "Reel",
+      "views": 1821,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://instagram.fwbw1-1.fna.fbcdn.net/v/t51.82787-15/952266070_18124641370859948_527640867746385785_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODQzNTExMzgwODk4Njg3ODE4MTI0NjQxMzY3ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Heiv3Ngg5DsQ7kNvwG9zQWG&_nc_oc=AdrEhaXbBC2AgmljygW2EDk5g7d9kfc47qFPNnAEeUfWpVPbgayJmpx1Ec83JCTqjp8&_nc_zt=23&_nc_ht=instagram.fwbw1-1.fna&_nc_gid=5LsevzOkF359Id5rIGs5BQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHLy9wk3H8NSTnZzEYPiKleH4lNDhQfZF03wrj-eu4mQ&oe=6B248E78",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 1695
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 1753
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 1776
+        },
+        {
+          "t": "2026-12-11T03:39:29.837Z",
+          "v": 1778
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 1784
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 1784
+        },
+        {
+          "t": "2026-12-11T10:07:45.652Z",
+          "v": 1784
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 1794
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 1798
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 1798
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 1804
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 1808
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 1809
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 1809
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1820
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1821
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_Dgu7klWzYL-.jpg",
+      "thumbSrc": "https://instagram.fwbw1-1.fna.fbcdn.net/v/t51.82787-15/952266070_18124641370859948_527640867746385785_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODQzNTExMzgwODk4Njg3ODE4MTI0NjQxMzY3ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Heiv3Ngg5DsQ7kNvwG9zQWG&_nc_oc=AdrEhaXbBC2AgmljygW2EDk5g7d9kfc47qFPNnAEeUfWpVPbgayJmpx1Ec83JCTqjp8&_nc_zt=23&_nc_ht=instagram.fwbw1-1.fna&_nc_gid=5LsevzOkF359Id5rIGs5BQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHLy9wk3H8NSTnZzEYPiKleH4lNDhQfZF03wrj-eu4mQ&oe=6B248E78"
+    },
+    {
+      "id": "Instagram:DguCv1xOnMQ",
+      "date": "2026-12-09",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DguCv1xOnMQ/",
+      "topic": "she was right ",
+      "format": "Reel",
+      "views": 322,
+      "likes": 9,
+      "comments": 0,
+      "thumb": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/946224540_2166283924009209_6395834011980907891_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4NTE5ODY5NTMxNDE5MjE5NTAzOTk4NTkyODIxMzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=suzMi6geBkYQ7kNvwEfrqeW&_nc_oc=AdoOB3_emLGtEld0O5YVCuNV5Ug4SyQunKFin-S0063nyuCBS2Fsqt2S02BKXqD0qqb9nPzL4Bx0HEYy0Uc2Ey9x&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=knBVDSpnm-E7ualOwzAe0g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUySZn5y44bsm_HdofWNMXFvjAhm6pH4g2R2war6lKS5g&oe=6B246E2A",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 146
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 147
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 226
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 261
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 292
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 293
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 293
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 309
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 317
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 319
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 320
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 322
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 322
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 322
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 322
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 322
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DguCv1xOnMQ.jpg",
+      "thumbSrc": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/946224540_2166283924009209_6395834011980907891_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4NTE5ODY5NTMxNDE5MjE5NTAzOTk4NTkyODIxMzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=suzMi6geBkYQ7kNvwEfrqeW&_nc_oc=AdoOB3_emLGtEld0O5YVCuNV5Ug4SyQunKFin-S0063nyuCBS2Fsqt2S02BKXqD0qqb9nPzL4Bx0HEYy0Uc2Ey9x&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=knBVDSpnm-E7ualOwzAe0g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUySZn5y44bsm_HdofWNMXFvjAhm6pH4g2R2war6lKS5g&oe=6B246E2A"
+    },
+    {
+      "id": "Instagram:DguBthBSWts",
+      "date": "2026-12-09",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DguBthBSWts/",
+      "topic": "this one made me think for real",
+      "format": "Reel",
+      "views": 327,
+      "likes": 12,
+      "comments": 1,
+      "thumb": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/951923559_1851396472775328_6086677316320448784_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4MDY0MDkzMDY4Nzg1MjE3MjcwMzgwOTg3OTc5MDc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ORY2kPXVDu4Q7kNvwFxynjR&_nc_oc=Adp3Zq3d2RUZnxW8uBxDdS_TjjpcLELGClmnHYMgMGl0JH6MEHkGwKGNRisV954UZmLJHCtJlTpav3SlNNRa84bj&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=FChUzamo1e6udfo89-WpgQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUzs5XSn3iPi_5piFvOrD9h5TtEkRU5BWOkwinChnnI3w&oe=6B248A30",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 143
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 144
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 231
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 265
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 298
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 299
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 299
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 315
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 322
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 323
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 324
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 325
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 325
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 325
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 327
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 327
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DguBthBSWts.jpg",
+      "thumbSrc": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/951923559_1851396472775328_6086677316320448784_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4MDY0MDkzMDY4Nzg1MjE3MjcwMzgwOTg3OTc5MDc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ORY2kPXVDu4Q7kNvwFxynjR&_nc_oc=Adp3Zq3d2RUZnxW8uBxDdS_TjjpcLELGClmnHYMgMGl0JH6MEHkGwKGNRisV954UZmLJHCtJlTpav3SlNNRa84bj&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=FChUzamo1e6udfo89-WpgQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUzs5XSn3iPi_5piFvOrD9h5TtEkRU5BWOkwinChnnI3w&oe=6B248A30"
+    },
+    {
+      "id": "Instagram:DguAva5S_8D",
+      "date": "2026-12-09",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DguAva5S_8D/",
+      "topic": "watching ≠ understanding ",
+      "format": "Reel",
+      "views": 354,
+      "likes": 13,
+      "comments": 2,
+      "thumb": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/952349319_1140877028843545_5309178357272273346_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NjM3Mzc0NjYzMDQwMzI2MDQ3NDg5NjMzNjQzNjI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=bBORlDb6_jsQ7kNvwHkvF9N&_nc_oc=Adq-QQp8rlWcjGMfoeJU61SirORK59lANbKxzbuBiQyxdonrbVe25QZN7c2xMxAz264&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=CXhYnf4o60jWjM7G1nwlzg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUoPy3l8SPGr48J_CLWIer7BAZIRHRbpPxZ6Po-mEkSMw&oe=6B24A4A3",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 158
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 159
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 254
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 289
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 323
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 326
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 326
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 343
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 352
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 353
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 354
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 354
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 354
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 354
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 354
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 354
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DguAva5S_8D.jpg",
+      "thumbSrc": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/952349319_1140877028843545_5309178357272273346_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NjM3Mzc0NjYzMDQwMzI2MDQ3NDg5NjMzNjQzNjI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=bBORlDb6_jsQ7kNvwHkvF9N&_nc_oc=Adq-QQp8rlWcjGMfoeJU61SirORK59lANbKxzbuBiQyxdonrbVe25QZN7c2xMxAz264&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=CXhYnf4o60jWjM7G1nwlzg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUoPy3l8SPGr48J_CLWIer7BAZIRHRbpPxZ6Po-mEkSMw&oe=6B24A4A3"
+    },
+    {
+      "id": "Instagram:DguAjK8SZLE",
+      "date": "2026-12-09",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DguAjK8SZLE/",
+      "topic": "the episode was good. playing it was different #podcast #curry",
+      "format": "Reel",
+      "views": 414,
+      "likes": 14,
+      "comments": 0,
+      "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/950258628_1508038137922025_5443313280769906132_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NTUzMTk4MzIxMzI1MjI3MzY1NDI5NzY3NDg5OTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=jxSXV-iI2X4Q7kNvwELZtAr&_nc_oc=AdqArajOaYKHGfDVatIW41k_cxtUt32q_6uKSydVFj1Tl5RXvOQQkUnNjWburNKUmwU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=6RAyg1_pQjVVap-dZKRg1Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVch0J7fS3rNGLze1t3NxBflP7bzbYFBC2Q8aQB4a3miQ&oe=6B247183",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 187
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 187
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 295
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 333
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 371
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 372
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 372
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 390
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 406
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 407
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 411
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 411
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 411
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 411
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 411
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 414
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DguAjK8SZLE.jpg",
+      "thumbSrc": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/950258628_1508038137922025_5443313280769906132_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NTUzMTk4MzIxMzI1MjI3MzY1NDI5NzY3NDg5OTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=jxSXV-iI2X4Q7kNvwELZtAr&_nc_oc=AdqArajOaYKHGfDVatIW41k_cxtUt32q_6uKSydVFj1Tl5RXvOQQkUnNjWburNKUmwU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=6RAyg1_pQjVVap-dZKRg1Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVch0J7fS3rNGLze1t3NxBflP7bzbYFBC2Q8aQB4a3miQ&oe=6B247183"
+    },
+    {
+      "id": "Instagram:Dgpxu2RBA2r",
+      "date": "2026-12-07",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/Dgpxu2RBA2r/",
+      "topic": "deleting it never works. this did #screentime #doomscrolling #brainrot #curry #fyppppppppp",
+      "format": "Reel",
+      "views": 1390,
+      "likes": 20,
+      "comments": 2,
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/906074550_5635150536710491_159010015340611274_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NDQ2MzgxMTYxMjA3NTIwMzA1MDY4Mjc2MjY0MzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9zIn0%3D&_nc_ohc=I1z5QnGrD4gQ7kNvwFVUcyw&_nc_oc=Adqxntv80iySy87ZroYMYn6-ym8MGWQLDFFLuYgegFkAx5Fr4-_jQS8Zk3FrnN3tygs91WBP8ixM86eLiUSc0Tc-&_nc_zt=23&se=-1&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=WGuuJAXHRKGE4bzePrJ7iQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQIAAAA&oh=00_AQV26HaB5O1ypIkB4k-L-_jtbElkXFrGyKUWEFBVnh-zCw&oe=6B249ACC",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 1353
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 1355
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 1366
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 1367
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 1369
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 1369
+        },
+        {
+          "t": "2026-12-11T10:07:45.652Z",
+          "v": 1369
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 1373
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 1375
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 1375
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 1378
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 1380
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 1381
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 1381
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1389
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1390
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_Dgpxu2RBA2r.jpg",
+      "thumbSrc": "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/906074550_5635150536710491_159010015340611274_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NDQ2MzgxMTYxMjA3NTIwMzA1MDY4Mjc2MjY0MzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9zIn0%3D&_nc_ohc=I1z5QnGrD4gQ7kNvwFVUcyw&_nc_oc=Adqxntv80iySy87ZroYMYn6-ym8MGWQLDFFLuYgegFkAx5Fr4-_jQS8Zk3FrnN3tygs91WBP8ixM86eLiUSc0Tc-&_nc_zt=23&se=-1&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=WGuuJAXHRKGE4bzePrJ7iQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQIAAAA&oh=00_AQV26HaB5O1ypIkB4k-L-_jtbElkXFrGyKUWEFBVnh-zCw&oe=6B249ACC"
+    },
+    {
+      "id": "Instagram:DgpybHySBoV",
+      "date": "2026-12-07",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgpybHySBoV/",
+      "topic": "recognising ≠ understanding",
+      "format": "Reel",
+      "views": 474,
+      "likes": 25,
+      "comments": 1,
+      "thumb": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/944934096_4496708910640115_789284887304144191_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NzUwNjI4MDMwNzIyMTExNDA2NDEwNDg1ODE4NTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=BQKUgpJCawYQ7kNvwHglwls&_nc_oc=Adriqs7JeZTyOszwjP6zu1AR_Lc3pSnTGKamxFfu-P1IpbmWlARB7s5lWsGvNzaYO-U&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUXwzpk0M7QFWN-gAPv8sILoAvCWNLHX_TB10f9RuBhUQ&oe=6B24937F",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 473
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-12T17:04:45.264Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 474
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 474
+        }
+      ],
+      "thumbFile": "thumbs/Instagram_DgpybHySBoV.jpg",
+      "thumbSrc": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/944934096_4496708910640115_789284887304144191_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NzUwNjI4MDMwNzIyMTExNDA2NDEwNDg1ODE4NTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=BQKUgpJCawYQ7kNvwHglwls&_nc_oc=Adriqs7JeZTyOszwjP6zu1AR_Lc3pSnTGKamxFfu-P1IpbmWlARB7s5lWsGvNzaYO-U&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUXwzpk0M7QFWN-gAPv8sILoAvCWNLHX_TB10f9RuBhUQ&oe=6B24937F"
+    },
+    {
+      "id": "YouTube:94ywGY54u_U",
+      "date": "2026-12-02",
+      "creatorId": "CUR-002",
+      "platform": "YouTube",
+      "link": "https://www.youtube.com/shorts/94ywGY54u_U",
+      "topic": "It’s getting worse and I’m a part of it🥲 #chatgpt #brainrot #ai #studytok #curry",
+      "format": "Short",
+      "views": 1408,
+      "likes": 21,
+      "comments": 0,
+      "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
+      "placeholder": false,
+      "updated": "2026-12-13T15:16:02.037Z",
+      "history": [
+        {
+          "t": "2026-12-08T15:40:11.488Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-08T23:35:44.647Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-09T11:28:24.619Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-10T03:06:58.776Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-10T08:46:52.847Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-10T15:11:30.477Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-10T21:25:11.442Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-10T22:50:33.025Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-11T03:39:30.036Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-11T09:55:27.612Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-11T10:05:32.844Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-11T10:07:46.480Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-11T15:11:30.788Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-11T16:15:25.210Z",
+          "v": 1407
+        },
+        {
+          "t": "2026-12-11T22:36:14.737Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-12T04:44:13.619Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-12T09:38:10.849Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-12T10:56:16.218Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-12T17:04:46.050Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-12T23:13:56.540Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-13T04:30:55.716Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-13T05:24:27.950Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-13T11:34:49.358Z",
+          "v": 1408
+        },
+        {
+          "t": "2026-12-13T15:16:02.037Z",
+          "v": 1408
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgaoJS9yWmD",
+      "date": "2026-12-02",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgaoJS9yWmD/",
+      "topic": "1am learning hits different ",
+      "format": "Reel",
+      "views": 451,
+      "likes": 31,
+      "comments": 1,
+      "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/938384995_1168157525961251_1185471525611304636_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcyMDE3NjIxODEzOTAxMTExMjk5MTkyMDMxNDUwNTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=Of17WnYqAzoQ7kNvwEPzo8h&_nc_oc=Adqj9Yl60rgz06v9ONjVBRHamsMSi4zyBa_MUhOUfEWqAdJDNPTl0g8yRRTUsxi4BDE&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWvPK6djHlLwE2d_x9W04aY6NAUdCrIG6-WO36EuB6bnQ&oe=6B249B4F",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgaoJS9yWmD.jpg",
+      "thumbSrc": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/938384995_1168157525961251_1185471525611304636_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcyMDE3NjIxODEzOTAxMTExMjk5MTkyMDMxNDUwNTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=Of17WnYqAzoQ7kNvwEPzo8h&_nc_oc=Adqj9Yl60rgz06v9ONjVBRHamsMSi4zyBa_MUhOUfEWqAdJDNPTl0g8yRRTUsxi4BDE&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWvPK6djHlLwE2d_x9W04aY6NAUdCrIG6-WO36EuB6bnQ&oe=6B249B4F",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-12T17:04:45.264Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 451
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 451
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgdF-ihIIXR",
+      "date": "2026-12-02",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgdF-ihIIXR/",
+      "topic": "1am learning hits different",
+      "format": "Reel",
+      "views": 589,
+      "likes": 21,
+      "comments": 0,
+      "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940006584_18122853145859948_6990952587165412520_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzQxNDMyODM1MTY4ODE0NTE4MTIyODUzMTQyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=scwdse1aaucQ7kNvwGIb3DA&_nc_oc=Adpve3Xr7VBJdHKTJKSdynh9Qj0N7WhDWz80FtqjePXL1HI24MHdoFG4AebWsSDJ5b7MSjucHaxYdpnWobYiLs3a&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXjjiThfnwFLjfYkLBT2KUsRsu6UVe0Qed6DjUhwXbeYQ&oe=6B2499F2",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgdF-ihIIXR.jpg",
+      "thumbSrc": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940006584_18122853145859948_6990952587165412520_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzQxNDMyODM1MTY4ODE0NTE4MTIyODUzMTQyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=scwdse1aaucQ7kNvwGIb3DA&_nc_oc=Adpve3Xr7VBJdHKTJKSdynh9Qj0N7WhDWz80FtqjePXL1HI24MHdoFG4AebWsSDJ5b7MSjucHaxYdpnWobYiLs3a&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXjjiThfnwFLjfYkLBT2KUsRsu6UVe0Qed6DjUhwXbeYQ&oe=6B2499F2",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 573
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 576
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 580
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 580
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 580
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 580
+        },
+        {
+          "t": "2026-12-11T10:07:45.652Z",
+          "v": 580
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 582
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 582
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 582
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 583
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 585
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 588
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 589
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 589
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 589
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgakgvRojv2",
+      "date": "2026-12-01",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgakgvRojv2/",
+      "topic": "it’s getting worse and i’m part of it🥲",
+      "format": "Reel",
+      "views": 1564,
+      "likes": 0,
+      "comments": 2,
+      "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940347524_18122601958859948_4723214734732512531_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcwNDE5NDk3NzgwNzM1MDE4MTIyNjAxOTU1ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=px2mqCdtieoQ7kNvwETBEMz&_nc_oc=AdpanMsT4AU1fwcbQxIPC0OX5m1BrsduacUPn8Pm2LEIxhQDqgIqXwTm1nq-fdW4c3bli0lbuFyEPGw_FXQJjyxM&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWEVdSF9iAvPHCKqkvpTB-l2_8M8Jcz99UK6r5WOGnyXg&oe=6B247A95",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgakgvRojv2.jpg",
+      "thumbSrc": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940347524_18122601958859948_4723214734732512531_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcwNDE5NDk3NzgwNzM1MDE4MTIyNjAxOTU1ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=px2mqCdtieoQ7kNvwETBEMz&_nc_oc=AdpanMsT4AU1fwcbQxIPC0OX5m1BrsduacUPn8Pm2LEIxhQDqgIqXwTm1nq-fdW4c3bli0lbuFyEPGw_FXQJjyxM&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWEVdSF9iAvPHCKqkvpTB-l2_8M8Jcz99UK6r5WOGnyXg&oe=6B247A95",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 1550
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 1553
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 1555
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 1555
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 1556
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 1556
+        },
+        {
+          "t": "2026-12-11T10:07:45.652Z",
+          "v": 1556
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 1559
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 1559
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 1562
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 1564
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 1564
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 1564
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 1564
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1564
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1564
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgXMUhlzkrR",
+      "date": "2026-11-30",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgXMUhlzkrR/",
+      "topic": "Things that can cure your brainrot, no detox needed✨👀",
+      "format": "Reel",
+      "views": 1924,
+      "likes": 34,
+      "comments": 0,
+      "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/936558081_18122248666859948_3000967644204734189_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTc1MzM3NzYwMzczNDIyNTE4MTIyMjQ4NjYzODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=TXxm04SSZVoQ7kNvwFxCM7C&_nc_oc=Adp_1zM99M6IeKVgjDvCu5zfpyD81VyHk50Zw1Kzzh8vgFhtOIO3KZB7Z-zS1YOVN9rDzn-fGUBeSg-bD9_znLMz&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXEGp-nyXLMQmL-fTjdt2wOw7TAcJqiCgDdKun0e1wpfQ&oe=6B2495AD",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgXMUhlzkrR.jpg",
+      "thumbSrc": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/936558081_18122248666859948_3000967644204734189_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTc1MzM3NzYwMzczNDIyNTE4MTIyMjQ4NjYzODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=TXxm04SSZVoQ7kNvwFxCM7C&_nc_oc=Adp_1zM99M6IeKVgjDvCu5zfpyD81VyHk50Zw1Kzzh8vgFhtOIO3KZB7Z-zS1YOVN9rDzn-fGUBeSg-bD9_znLMz&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXEGp-nyXLMQmL-fTjdt2wOw7TAcJqiCgDdKun0e1wpfQ&oe=6B2495AD",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 1922
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1924
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1924
+        }
+      ]
+    },
+    {
+      "id": "YouTube:Zo9cJ3Pe6sM",
+      "date": "2026-11-29",
+      "creatorId": "CUR-002",
+      "platform": "YouTube",
+      "link": "https://www.youtube.com/shorts/Zo9cJ3Pe6sM",
+      "topic": "Romanticise having a healthy mind, a curious brain and an attention span longer than 15 se",
+      "format": "Short",
+      "views": 46,
+      "likes": 4,
+      "comments": 0,
+      "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
+      "placeholder": false,
+      "updated": "2026-12-13T15:16:02.037Z",
+      "history": [
+        {
+          "t": "2026-12-08T15:40:11.488Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-08T23:35:44.647Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-09T11:28:24.619Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-10T03:06:58.776Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-10T08:46:52.847Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-10T15:11:30.478Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-10T21:25:11.442Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-10T22:50:33.025Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-11T03:39:30.036Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-11T09:55:27.612Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-11T10:05:32.844Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-11T10:07:46.480Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-11T15:11:30.788Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-11T16:15:25.211Z",
+          "v": 45
+        },
+        {
+          "t": "2026-12-11T22:36:14.737Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-12T04:44:13.619Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-12T09:38:10.849Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-12T10:56:16.218Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-12T17:04:46.050Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-12T23:13:56.540Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-13T04:30:55.716Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-13T05:24:27.950Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-13T11:34:49.358Z",
+          "v": 46
+        },
+        {
+          "t": "2026-12-13T15:16:02.037Z",
+          "v": 46
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgUf-3YzezC",
+      "date": "2026-11-29",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgUf-3YzezC/",
+      "topic": "Small daily habits can make a big difference. Protect your attention, keep learning, prior",
+      "format": "Reel",
+      "views": 1752,
+      "likes": 34,
+      "comments": 4,
+      "thumb": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/936856650_18121970158859948_7398924676126430228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDk5NTQyNTE3OTUyODM4NjE4MTIxOTcwMTUyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=ehiRuV87Qw4Q7kNvwELPXcL&_nc_oc=AdpGF4hahXTOXJ1js8_ui8TkGkerX_7ZmswsHowFHAHJaEL3h5RkNgnbIiaXvrB0dJjNLzXuydHHRVn6i7hKqW9Q&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWAlcqTnyigwst0GnaY6NQbKDPRp1NebBn6QKDz7slJbA&oe=6B249427",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgUf-3YzezC.jpg",
+      "thumbSrc": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/936856650_18121970158859948_7398924676126430228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDk5NTQyNTE3OTUyODM4NjE4MTIxOTcwMTUyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=ehiRuV87Qw4Q7kNvwELPXcL&_nc_oc=AdpGF4hahXTOXJ1js8_ui8TkGkerX_7ZmswsHowFHAHJaEL3h5RkNgnbIiaXvrB0dJjNLzXuydHHRVn6i7hKqW9Q&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWAlcqTnyigwst0GnaY6NQbKDPRp1NebBn6QKDz7slJbA&oe=6B249427",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 1752
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 1752
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgSNwBLzWni",
+      "date": "2026-11-28",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgSNwBLzWni/",
+      "topic": "The way we’re using AI needs to be studied 😭",
+      "format": "Video",
+      "views": 2510,
+      "likes": 35,
+      "comments": 3,
+      "thumb": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/931365026_1176843011698186_7191120174773704818_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MjI5MDExNjAzNzA5MDExNTgwNTcxMjAyOTg5NjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMucyJ9&_nc_ohc=dspsMRqkZAoQ7kNvwGPsOZA&_nc_oc=AdqernjVrHUqBMDhzEaGs-0-NPe_A35KTXtGcxKlvaiqqolGxTD2_o1l8jsT4vlap5THWKuSaCYEAmAsbqJESN99&_nc_zt=23&se=-1&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQIAAAA&oh=00_AQUnquInZ_TpLoAWOXusDJ_PapGYhnVVUWD_E2Zp95cyfQ&oe=6B249215",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgSNwBLzWni.jpg",
+      "thumbSrc": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/931365026_1176843011698186_7191120174773704818_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MjI5MDExNjAzNzA5MDExNTgwNTcxMjAyOTg5NjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMucyJ9&_nc_ohc=dspsMRqkZAoQ7kNvwGPsOZA&_nc_oc=AdqernjVrHUqBMDhzEaGs-0-NPe_A35KTXtGcxKlvaiqqolGxTD2_o1l8jsT4vlap5THWKuSaCYEAmAsbqJESN99&_nc_zt=23&se=-1&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQIAAAA&oh=00_AQUnquInZ_TpLoAWOXusDJ_PapGYhnVVUWD_E2Zp95cyfQ&oe=6B249215",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-11T09:55:26.888Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-11T16:15:24.341Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-12T17:04:45.263Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-13T11:34:48.541Z",
+          "v": 2510
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 2510
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgSNdc_OOhe",
+      "date": "2026-11-28",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgSNdc_OOhe/",
+      "topic": "10 YouTube videos worth more than an hour of scrolling. Save this for later 📌 #youtube #l",
+      "format": "Video",
+      "views": 560,
+      "likes": 24,
+      "comments": 0,
+      "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/931507958_4470782283176673_4934697127093213282_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MTAxNDI5OTY5MTEwMjE4NjY1MzgyNzQzNzEwMTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=72wXAR8fkloQ7kNvwHepZs-&_nc_oc=AdroVIkZlE1xcqaQt5zxMAOajIhEybjVsU6-MMWYX7aToTfR1UPCpfOj-_zsN6kcFcs&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXtPsQCv9ucQm1vK1XRvqf21B9rjocfHuyHliPi0aa4wQ&oe=6B249DA1",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgSNdc_OOhe.jpg",
+      "thumbSrc": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/931507958_4470782283176673_4934697127093213282_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MTAxNDI5OTY5MTEwMjE4NjY1MzgyNzQzNzEwMTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=72wXAR8fkloQ7kNvwHepZs-&_nc_oc=AdroVIkZlE1xcqaQt5zxMAOajIhEybjVsU6-MMWYX7aToTfR1UPCpfOj-_zsN6kcFcs&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXtPsQCv9ucQm1vK1XRvqf21B9rjocfHuyHliPi0aa4wQ&oe=6B249DA1",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-12T17:04:45.264Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 560
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 560
+        }
+      ]
+    },
+    {
+      "id": "Instagram:DgSJIfWOe38",
+      "date": "2026-11-28",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "link": "https://www.instagram.com/p/DgSJIfWOe38/",
+      "topic": "Brain fog is real 🦁 What's your fix? #brainfog #studentlife #productivity #chatgpt",
+      "format": "Video",
+      "views": 646,
+      "likes": 33,
+      "comments": 1,
+      "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/936121181_2418719915202246_3461147581483224544_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDMzMTk4MTUzODA2MTgyMDExNTExOTY1Nzc2NjkwMjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RsmejyrRp1oQ7kNvwFDEBWt&_nc_oc=AdpUvWg-DrmBM-mg9RZxJNgtWd3lKivrzpWS0r4WdBR2ziOGZyjB98S8_0w5CUtQX8Y&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWuk6zoD_IeklqDw-MjF1dhukk2O7mX5Jye_Biqpp6z4A&oe=6B2475BE",
+      "placeholder": false,
+      "thumbFile": "thumbs/Instagram_DgSJIfWOe38.jpg",
+      "thumbSrc": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/936121181_2418719915202246_3461147581483224544_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDMzMTk4MTUzODA2MTgyMDExNTExOTY1Nzc2NjkwMjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RsmejyrRp1oQ7kNvwFDEBWt&_nc_oc=AdpUvWg-DrmBM-mg9RZxJNgtWd3lKivrzpWS0r4WdBR2ziOGZyjB98S8_0w5CUtQX8Y&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWuk6zoD_IeklqDw-MjF1dhukk2O7mX5Jye_Biqpp6z4A&oe=6B2475BE",
+      "updated": "2026-12-13T15:16:01.316Z",
+      "history": [
+        {
+          "t": "2026-12-10T08:46:52.627Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-10T15:11:30.209Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-10T21:25:10.739Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-11T03:39:29.838Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-11T09:55:26.889Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-11T10:05:32.172Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-11T10:07:45.653Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-11T16:15:24.342Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-11T22:36:14.047Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-12T04:44:12.941Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-12T10:56:15.992Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-12T17:04:45.264Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-12T23:13:53.828Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-13T05:24:27.102Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-13T11:34:48.542Z",
+          "v": 646
+        },
+        {
+          "t": "2026-12-13T15:16:01.316Z",
+          "v": 646
+        }
+      ]
+    },
+    {
+      "id": "YouTube:gYLSVpV2oBU",
+      "date": "2026-11-28",
+      "creatorId": "CUR-002",
+      "platform": "YouTube",
+      "link": "https://www.youtube.com/shorts/gYLSVpV2oBU",
+      "topic": "The way we are using AI needs to be studied😭 #chatgpt #genzhumor #funny #brainrot #funny",
+      "format": "Short",
+      "views": 1362,
+      "likes": 7,
+      "comments": 0,
+      "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
+      "placeholder": false,
+      "updated": "2026-12-13T15:16:02.037Z",
+      "history": [
+        {
+          "t": "2026-12-08T15:40:11.488Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-08T23:35:44.647Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-09T11:28:24.619Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-10T03:06:58.776Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-10T08:46:52.847Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-10T15:11:30.478Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-10T21:25:11.442Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-10T22:50:33.025Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-11T03:39:30.036Z",
+          "v": 1358
+        },
+        {
+          "t": "2026-12-11T09:55:27.613Z",
+          "v": 1359
+        },
+        {
+          "t": "2026-12-11T10:05:32.844Z",
+          "v": 1359
+        },
+        {
+          "t": "2026-12-11T10:07:46.480Z",
+          "v": 1359
+        },
+        {
+          "t": "2026-12-11T15:11:30.788Z",
+          "v": 1359
+        },
+        {
+          "t": "2026-12-11T16:15:25.211Z",
+          "v": 1359
+        },
+        {
+          "t": "2026-12-11T22:36:14.738Z",
+          "v": 1361
+        },
+        {
+          "t": "2026-12-12T04:44:13.619Z",
+          "v": 1361
+        },
+        {
+          "t": "2026-12-12T09:38:10.849Z",
+          "v": 1361
+        },
+        {
+          "t": "2026-12-12T10:56:16.218Z",
+          "v": 1361
+        },
+        {
+          "t": "2026-12-12T17:04:46.050Z",
+          "v": 1362
+        },
+        {
+          "t": "2026-12-12T23:13:56.540Z",
+          "v": 1362
+        },
+        {
+          "t": "2026-12-13T04:30:55.716Z",
+          "v": 1362
+        },
+        {
+          "t": "2026-12-13T05:24:27.950Z",
+          "v": 1362
+        },
+        {
+          "t": "2026-12-13T11:34:49.358Z",
+          "v": 1362
+        },
+        {
+          "t": "2026-12-13T15:16:02.037Z",
+          "v": 1362
+        }
+      ]
     }
-   ],
-   "thumbFile": "thumbs/Instagram_Dg2a7O4zqAO.jpg",
-   "thumbSrc": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/958103514_18125506792859948_5483681787618434042_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU0MzMzNDUxMDIwNjk5MDE4MTI1NTA2Nzg2ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RP9Hg2cpF28Q7kNvwG4Cf_x&_nc_oc=AdoWoqjRIlgz1puaP-bES9hN_K9lFd3dlATN8x_VNglPSYofbex33AjIAFb5FUOJ0FE&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=O8Khr0ugCm4EsSISIET40g&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUEuHi9oAh8dNUPbm_d2AK0ZMaAL8JqCKtQaiqeTlkt_g&oe=6B249EE9"
-  },
-  {
-   "id": "Instagram:Dg2gzdvyM6a",
-   "date": "2026-12-12",
-   "creatorId": "CUR-006",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/Dg2gzdvyM6a/",
-   "topic": "I was 8x off. what was your guess? ",
-   "format": "Reel",
-   "views": 243,
-   "likes": 7,
-   "comments": 1,
-   "thumb": "https://scontent-mia5-1.cdninstagram.com/v/t51.82787-15/957048164_17901689397456565_5391319954991761925_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU2OTE4ODk4ODIxMDg0MjE3OTAxNjg5MzkxNDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rlIl3Lppl-kQ7kNvwGUSpkJ&_nc_oc=AdrE6cLlwSPa2LuqhtM9tK4MX3Ds1gD7u9sF5zJP1R1Z6WZ6qwSVIcK3eUp-wXyxjYc&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=5iUf6XWdFPHuXOguay8NxA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVaX3J-fVwnHlVAhIfe27vOU_PTZObDN3mhQW_-MO32MQ&oe=6B246FFB",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
+  ],
+  "snapshots": [
     {
-     "t": "2026-12-12T17:04:45.264Z",
-     "v": 228
+      "date": "2026-11-24",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 17
     },
     {
-     "t": "2026-12-12T23:13:53.829Z",
-     "v": 234
+      "date": "2026-11-25",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 19
     },
     {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 236
+      "date": "2026-11-26",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 19
     },
     {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 243
+      "date": "2026-11-27",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 20
     },
     {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 243
+      "date": "2026-11-28",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 22
+    },
+    {
+      "date": "2026-11-28",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 4
+    },
+    {
+      "date": "2026-11-29",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 21
+    },
+    {
+      "date": "2026-11-29",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 6
+    },
+    {
+      "date": "2026-11-30",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 26
+    },
+    {
+      "date": "2026-11-30",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 6
+    },
+    {
+      "date": "2026-12-01",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 30
+    },
+    {
+      "date": "2026-12-01",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 10
+    },
+    {
+      "date": "2026-12-02",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 30
+    },
+    {
+      "date": "2026-12-02",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 11
+    },
+    {
+      "date": "2026-12-03",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 32
+    },
+    {
+      "date": "2026-12-03",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 11
+    },
+    {
+      "date": "2026-12-04",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 34
+    },
+    {
+      "date": "2026-12-04",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 12
+    },
+    {
+      "date": "2026-12-05",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 34
+    },
+    {
+      "date": "2026-12-05",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 12
+    },
+    {
+      "date": "2026-12-06",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 34
+    },
+    {
+      "date": "2026-12-06",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 12
+    },
+    {
+      "date": "2026-12-07",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 34
+    },
+    {
+      "date": "2026-12-07",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 12
+    },
+    {
+      "date": "2026-12-08",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 34
+    },
+    {
+      "date": "2026-12-08",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 13
+    },
+    {
+      "date": "2026-12-09",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 34
+    },
+    {
+      "date": "2026-12-09",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 16
+    },
+    {
+      "date": "2026-12-10",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 35
+    },
+    {
+      "date": "2026-12-10",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 18
+    },
+    {
+      "date": "2026-12-11",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 35
+    },
+    {
+      "date": "2026-12-11",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 20
+    },
+    {
+      "date": "2026-12-11",
+      "creatorId": "CUR-006",
+      "platform": "Instagram",
+      "followers": 0
+    },
+    {
+      "date": "2026-12-12",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 35
+    },
+    {
+      "date": "2026-12-12",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 22
+    },
+    {
+      "date": "2026-12-12",
+      "creatorId": "CUR-006",
+      "platform": "Instagram",
+      "followers": 0
+    },
+    {
+      "date": "2026-12-13",
+      "creatorId": "CUR-002",
+      "platform": "Instagram",
+      "followers": 35
+    },
+    {
+      "date": "2026-12-13",
+      "creatorId": "CUR-005",
+      "platform": "Instagram",
+      "followers": 22
+    },
+    {
+      "date": "2026-12-13",
+      "creatorId": "CUR-006",
+      "platform": "Instagram",
+      "followers": 0
+    },
+    {
+      "date": "2026-12-13",
+      "creatorId": "CUR-008",
+      "platform": "Instagram",
+      "followers": 0
+    },
+    {
+      "date": "2026-12-13",
+      "creatorId": "CUR-009",
+      "platform": "Instagram",
+      "followers": 0
+    },
+    {
+      "date": "2026-12-13",
+      "creatorId": "CUR-010",
+      "platform": "Instagram",
+      "followers": 0
     }
-   ],
-   "thumbFile": "thumbs/Instagram_Dg2gzdvyM6a.jpg",
-   "thumbSrc": "https://scontent-mia5-1.cdninstagram.com/v/t51.82787-15/957048164_17901689397456565_5391319954991761925_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDU2OTE4ODk4ODIxMDg0MjE3OTAxNjg5MzkxNDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rlIl3Lppl-kQ7kNvwGUSpkJ&_nc_oc=AdrE6cLlwSPa2LuqhtM9tK4MX3Ds1gD7u9sF5zJP1R1Z6WZ6qwSVIcK3eUp-wXyxjYc&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=5iUf6XWdFPHuXOguay8NxA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVaX3J-fVwnHlVAhIfe27vOU_PTZObDN3mhQW_-MO32MQ&oe=6B246FFB"
-  },
-  {
-   "id": "YouTube:F5s3bjSDQqA",
-   "date": "2026-12-12",
-   "creatorId": "CUR-006",
-   "platform": "YouTube",
-   "link": "https://www.youtube.com/shorts/F5s3bjSDQqA",
-   "topic": "I was 8x off. what was your guess? #blinkit #zepto #quickcommerce #curry.",
-   "format": "Short",
-   "views": 1377,
-   "likes": 0,
-   "comments": 0,
-   "thumb": "https://i3.ytimg.com/vi/F5s3bjSDQqA/hqdefault.jpg",
-   "updated": "2026-12-13T15:16:02.585Z",
-   "history": [
-    {
-     "t": "2026-12-12T17:04:46.203Z",
-     "v": 188
-    },
-    {
-     "t": "2026-12-12T23:13:56.739Z",
-     "v": 1370
-    },
-    {
-     "t": "2026-12-13T04:30:56.387Z",
-     "v": 1375
-    },
-    {
-     "t": "2026-12-13T05:24:28.118Z",
-     "v": 1375
-    },
-    {
-     "t": "2026-12-13T11:34:49.598Z",
-     "v": 1376
-    },
-    {
-     "t": "2026-12-13T15:16:02.585Z",
-     "v": 1377
-    }
-   ]
-  },
-  {
-   "id": "YouTube:G7VOmRI9JLc",
-   "date": "2026-12-11",
-   "creatorId": "CUR-006",
-   "platform": "YouTube",
-   "link": "https://www.youtube.com/shorts/G7VOmRI9JLc",
-   "topic": "😅😅",
-   "format": "Short",
-   "views": 1307,
-   "likes": 4,
-   "comments": 0,
-   "thumb": "https://i4.ytimg.com/vi/G7VOmRI9JLc/hqdefault.jpg",
-   "updated": "2026-12-13T15:16:02.585Z",
-   "history": [
-    {
-     "t": "2026-12-11T15:11:30.965Z",
-     "v": 162
-    },
-    {
-     "t": "2026-12-11T16:15:25.404Z",
-     "v": 162
-    },
-    {
-     "t": "2026-12-11T22:36:14.905Z",
-     "v": 580
-    },
-    {
-     "t": "2026-12-12T04:44:13.776Z",
-     "v": 877
-    },
-    {
-     "t": "2026-12-12T09:38:10.989Z",
-     "v": 968
-    },
-    {
-     "t": "2026-12-12T10:56:16.674Z",
-     "v": 968
-    },
-    {
-     "t": "2026-12-12T17:04:46.203Z",
-     "v": 1092
-    },
-    {
-     "t": "2026-12-12T23:13:56.739Z",
-     "v": 1092
-    },
-    {
-     "t": "2026-12-13T04:30:56.388Z",
-     "v": 1092
-    },
-    {
-     "t": "2026-12-13T05:24:28.118Z",
-     "v": 1092
-    },
-    {
-     "t": "2026-12-13T11:34:49.598Z",
-     "v": 1302
-    },
-    {
-     "t": "2026-12-13T15:16:02.585Z",
-     "v": 1307
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgzrT35ygWO",
-   "date": "2026-12-11",
-   "creatorId": "CUR-006",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgzrT35ygWO/",
-   "topic": "😅😅",
-   "format": "Reel",
-   "views": 1973,
-   "likes": 6,
-   "comments": 0,
-   "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958182188_17901350247456565_7060888571387403013_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTc3MDk3MTYzMTU4NDY1NDE3OTAxMzUwMjQ0NDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Q2JCYhGGOS8Q7kNvwGVb2Sm&_nc_oc=AdquHfle-Pzgl8P4XzWr_b3Nmx3xDQJRfTkp-tnfhmYNWduw2lF2_Q_g84y0SfdGElt85b-iAs0lWQ2jLU3sVHzf&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=vJcxwg74ePYJgzKi0I2weA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQX8UT7yn0Lc3GP30ln0EWh2dw-z9gMPQ6noLKZ05gc_hw&oe=6B2489F5",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 1950
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 1959
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 1963
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 1965
-    },
-    {
-     "t": "2026-12-12T17:04:45.264Z",
-     "v": 1969
-    },
-    {
-     "t": "2026-12-12T23:13:53.829Z",
-     "v": 1971
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 1972
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 1973
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1973
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DgzrT35ygWO.jpg",
-   "thumbSrc": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958182188_17901350247456565_7060888571387403013_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTc3MDk3MTYzMTU4NDY1NDE3OTAxMzUwMjQ0NDU2NTY1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Q2JCYhGGOS8Q7kNvwGVb2Sm&_nc_oc=AdquHfle-Pzgl8P4XzWr_b3Nmx3xDQJRfTkp-tnfhmYNWduw2lF2_Q_g84y0SfdGElt85b-iAs0lWQ2jLU3sVHzf&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=vJcxwg74ePYJgzKi0I2weA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQX8UT7yn0Lc3GP30ln0EWh2dw-z9gMPQ6noLKZ05gc_hw&oe=6B2489F5"
-  },
-  {
-   "id": "Instagram:DgxosOvImWA",
-   "date": "2026-12-10",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgxosOvImWA/",
-   "topic": "number 1 surprised me too #brainrot #apps #ranking #curry #fyppppppppppppppppppppppppppppp",
-   "format": "Reel",
-   "views": 1693,
-   "likes": 0,
-   "comments": 0,
-   "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/949967514_18124961434859948_7287124057417985228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5NjUwMTMyMzM3NjAwMDE4MTI0OTYxNDMxODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=QoVS-JvsedcQ7kNvwH8hkvk&_nc_oc=AdoZndT1HiHSPp-PxEYxzF5KNoapvrTcVm-0Ou64oAmNkOF-fgJva2_UHF6J88q-nFcRyr3F88EZ8Z1_q3hVF1Kz&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=7aFcQ1bzPzXVUM1LYCmYLw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHXmbmRSHJeaRQErntoSLS8pjAHqPYQsLVf3mU1ihhzw&oe=6B24908C",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 1556
-    },
-    {
-     "t": "2026-12-11T03:39:29.837Z",
-     "v": 1587
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 1626
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 1626
-    },
-    {
-     "t": "2026-12-11T10:07:45.652Z",
-     "v": 1626
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 1652
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 1658
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 1658
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 1668
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 1675
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 1680
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 1681
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1691
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1693
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DgxosOvImWA.jpg",
-   "thumbSrc": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/949967514_18124961434859948_7287124057417985228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5NjUwMTMyMzM3NjAwMDE4MTI0OTYxNDMxODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=QoVS-JvsedcQ7kNvwH8hkvk&_nc_oc=AdoZndT1HiHSPp-PxEYxzF5KNoapvrTcVm-0Ou64oAmNkOF-fgJva2_UHF6J88q-nFcRyr3F88EZ8Z1_q3hVF1Kz&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=7aFcQ1bzPzXVUM1LYCmYLw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHXmbmRSHJeaRQErntoSLS8pjAHqPYQsLVf3mU1ihhzw&oe=6B24908C"
-  },
-  {
-   "id": "Instagram:DgxnnfvtEfB",
-   "date": "2026-12-10",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgxnnfvtEfB/",
-   "topic": "number 1 surprised me too ",
-   "format": "Reel",
-   "views": 392,
-   "likes": 11,
-   "comments": 1,
-   "thumb": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/945690288_4629901763889376_3098335316898112703_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5MTc3Nzk0MjY1Mjg2NTE1MTM1NzA0OTA2MjUzMzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rw9KQ1lMuyUQ7kNvwE4y-AR&_nc_oc=AdpO1O6-F_b-v4-1AFxpxJgUQ5Xl5t-OQxqs2HNJwV8tZp5LlWUONNuaa7RR4t5_Dbs&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=y_Pjj9ZU1rbAI_iGG2fpZA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWiHXuJNVWIofugB_LH7Jogq6EGh56imOR2EXlIHPWRng&oe=6B248DF9",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 230
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 277
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 338
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 339
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 339
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 372
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 387
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 388
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 389
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 391
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 391
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 391
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 392
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 392
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DgxnnfvtEfB.jpg",
-   "thumbSrc": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/945690288_4629901763889376_3098335316898112703_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE5MTc3Nzk0MjY1Mjg2NTE1MTM1NzA0OTA2MjUzMzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=rw9KQ1lMuyUQ7kNvwE4y-AR&_nc_oc=AdpO1O6-F_b-v4-1AFxpxJgUQ5Xl5t-OQxqs2HNJwV8tZp5LlWUONNuaa7RR4t5_Dbs&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=y_Pjj9ZU1rbAI_iGG2fpZA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWiHXuJNVWIofugB_LH7Jogq6EGh56imOR2EXlIHPWRng&oe=6B248DF9"
-  },
-  {
-   "id": "Instagram:Dgu7klWzYL-",
-   "date": "2026-12-09",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/Dgu7klWzYL-/",
-   "topic": "recognition is not understanding",
-   "format": "Reel",
-   "views": 1821,
-   "likes": 0,
-   "comments": 0,
-   "thumb": "https://instagram.fwbw1-1.fna.fbcdn.net/v/t51.82787-15/952266070_18124641370859948_527640867746385785_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODQzNTExMzgwODk4Njg3ODE4MTI0NjQxMzY3ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Heiv3Ngg5DsQ7kNvwG9zQWG&_nc_oc=AdrEhaXbBC2AgmljygW2EDk5g7d9kfc47qFPNnAEeUfWpVPbgayJmpx1Ec83JCTqjp8&_nc_zt=23&_nc_ht=instagram.fwbw1-1.fna&_nc_gid=5LsevzOkF359Id5rIGs5BQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHLy9wk3H8NSTnZzEYPiKleH4lNDhQfZF03wrj-eu4mQ&oe=6B248E78",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 1695
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 1753
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 1776
-    },
-    {
-     "t": "2026-12-11T03:39:29.837Z",
-     "v": 1778
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 1784
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 1784
-    },
-    {
-     "t": "2026-12-11T10:07:45.652Z",
-     "v": 1784
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 1794
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 1798
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 1798
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 1804
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 1808
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 1809
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 1809
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1820
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1821
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_Dgu7klWzYL-.jpg",
-   "thumbSrc": "https://instagram.fwbw1-1.fna.fbcdn.net/v/t51.82787-15/952266070_18124641370859948_527640867746385785_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODQzNTExMzgwODk4Njg3ODE4MTI0NjQxMzY3ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=Heiv3Ngg5DsQ7kNvwG9zQWG&_nc_oc=AdrEhaXbBC2AgmljygW2EDk5g7d9kfc47qFPNnAEeUfWpVPbgayJmpx1Ec83JCTqjp8&_nc_zt=23&_nc_ht=instagram.fwbw1-1.fna&_nc_gid=5LsevzOkF359Id5rIGs5BQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUHLy9wk3H8NSTnZzEYPiKleH4lNDhQfZF03wrj-eu4mQ&oe=6B248E78"
-  },
-  {
-   "id": "Instagram:DguCv1xOnMQ",
-   "date": "2026-12-09",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DguCv1xOnMQ/",
-   "topic": "she was right ",
-   "format": "Reel",
-   "views": 322,
-   "likes": 9,
-   "comments": 0,
-   "thumb": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/946224540_2166283924009209_6395834011980907891_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4NTE5ODY5NTMxNDE5MjE5NTAzOTk4NTkyODIxMzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=suzMi6geBkYQ7kNvwEfrqeW&_nc_oc=AdoOB3_emLGtEld0O5YVCuNV5Ug4SyQunKFin-S0063nyuCBS2Fsqt2S02BKXqD0qqb9nPzL4Bx0HEYy0Uc2Ey9x&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=knBVDSpnm-E7ualOwzAe0g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUySZn5y44bsm_HdofWNMXFvjAhm6pH4g2R2war6lKS5g&oe=6B246E2A",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 146
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 147
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 226
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 261
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 292
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 293
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 293
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 309
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 317
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 319
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 320
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 322
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 322
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 322
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 322
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 322
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DguCv1xOnMQ.jpg",
-   "thumbSrc": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/946224540_2166283924009209_6395834011980907891_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4NTE5ODY5NTMxNDE5MjE5NTAzOTk4NTkyODIxMzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=suzMi6geBkYQ7kNvwEfrqeW&_nc_oc=AdoOB3_emLGtEld0O5YVCuNV5Ug4SyQunKFin-S0063nyuCBS2Fsqt2S02BKXqD0qqb9nPzL4Bx0HEYy0Uc2Ey9x&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=knBVDSpnm-E7ualOwzAe0g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUySZn5y44bsm_HdofWNMXFvjAhm6pH4g2R2war6lKS5g&oe=6B246E2A"
-  },
-  {
-   "id": "Instagram:DguBthBSWts",
-   "date": "2026-12-09",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DguBthBSWts/",
-   "topic": "this one made me think for real",
-   "format": "Reel",
-   "views": 327,
-   "likes": 12,
-   "comments": 1,
-   "thumb": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/951923559_1851396472775328_6086677316320448784_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4MDY0MDkzMDY4Nzg1MjE3MjcwMzgwOTg3OTc5MDc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ORY2kPXVDu4Q7kNvwFxynjR&_nc_oc=Adp3Zq3d2RUZnxW8uBxDdS_TjjpcLELGClmnHYMgMGl0JH6MEHkGwKGNRisV954UZmLJHCtJlTpav3SlNNRa84bj&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=FChUzamo1e6udfo89-WpgQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUzs5XSn3iPi_5piFvOrD9h5TtEkRU5BWOkwinChnnI3w&oe=6B248A30",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 143
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 144
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 231
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 265
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 298
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 299
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 299
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 315
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 322
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 323
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 324
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 325
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 325
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 325
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 327
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 327
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DguBthBSWts.jpg",
-   "thumbSrc": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/951923559_1851396472775328_6086677316320448784_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE4MDY0MDkzMDY4Nzg1MjE3MjcwMzgwOTg3OTc5MDc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ORY2kPXVDu4Q7kNvwFxynjR&_nc_oc=Adp3Zq3d2RUZnxW8uBxDdS_TjjpcLELGClmnHYMgMGl0JH6MEHkGwKGNRisV954UZmLJHCtJlTpav3SlNNRa84bj&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=FChUzamo1e6udfo89-WpgQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUzs5XSn3iPi_5piFvOrD9h5TtEkRU5BWOkwinChnnI3w&oe=6B248A30"
-  },
-  {
-   "id": "Instagram:DguAva5S_8D",
-   "date": "2026-12-09",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DguAva5S_8D/",
-   "topic": "watching ≠ understanding ",
-   "format": "Reel",
-   "views": 354,
-   "likes": 13,
-   "comments": 2,
-   "thumb": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/952349319_1140877028843545_5309178357272273346_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NjM3Mzc0NjYzMDQwMzI2MDQ3NDg5NjMzNjQzNjI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=bBORlDb6_jsQ7kNvwHkvF9N&_nc_oc=Adq-QQp8rlWcjGMfoeJU61SirORK59lANbKxzbuBiQyxdonrbVe25QZN7c2xMxAz264&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=CXhYnf4o60jWjM7G1nwlzg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUoPy3l8SPGr48J_CLWIer7BAZIRHRbpPxZ6Po-mEkSMw&oe=6B24A4A3",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 158
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 159
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 254
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 289
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 323
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 326
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 326
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 343
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 352
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 353
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 354
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 354
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 354
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 354
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 354
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 354
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DguAva5S_8D.jpg",
-   "thumbSrc": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/952349319_1140877028843545_5309178357272273346_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NjM3Mzc0NjYzMDQwMzI2MDQ3NDg5NjMzNjQzNjI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=bBORlDb6_jsQ7kNvwHkvF9N&_nc_oc=Adq-QQp8rlWcjGMfoeJU61SirORK59lANbKxzbuBiQyxdonrbVe25QZN7c2xMxAz264&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=CXhYnf4o60jWjM7G1nwlzg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUoPy3l8SPGr48J_CLWIer7BAZIRHRbpPxZ6Po-mEkSMw&oe=6B24A4A3"
-  },
-  {
-   "id": "Instagram:DguAjK8SZLE",
-   "date": "2026-12-09",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DguAjK8SZLE/",
-   "topic": "the episode was good. playing it was different #podcast #curry",
-   "format": "Reel",
-   "views": 414,
-   "likes": 14,
-   "comments": 0,
-   "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/950258628_1508038137922025_5443313280769906132_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NTUzMTk4MzIxMzI1MjI3MzY1NDI5NzY3NDg5OTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=jxSXV-iI2X4Q7kNvwELZtAr&_nc_oc=AdqArajOaYKHGfDVatIW41k_cxtUt32q_6uKSydVFj1Tl5RXvOQQkUnNjWburNKUmwU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=6RAyg1_pQjVVap-dZKRg1Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVch0J7fS3rNGLze1t3NxBflP7bzbYFBC2Q8aQB4a3miQ&oe=6B247183",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 187
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 187
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 295
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 333
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 371
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 372
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 372
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 390
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 406
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 407
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 411
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 411
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 411
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 411
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 411
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 414
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DguAjK8SZLE.jpg",
-   "thumbSrc": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/950258628_1508038137922025_5443313280769906132_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODE3NTUzMTk4MzIxMzI1MjI3MzY1NDI5NzY3NDg5OTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=jxSXV-iI2X4Q7kNvwELZtAr&_nc_oc=AdqArajOaYKHGfDVatIW41k_cxtUt32q_6uKSydVFj1Tl5RXvOQQkUnNjWburNKUmwU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=6RAyg1_pQjVVap-dZKRg1Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVch0J7fS3rNGLze1t3NxBflP7bzbYFBC2Q8aQB4a3miQ&oe=6B247183"
-  },
-  {
-   "id": "Instagram:Dgpxu2RBA2r",
-   "date": "2026-12-07",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/Dgpxu2RBA2r/",
-   "topic": "deleting it never works. this did #screentime #doomscrolling #brainrot #curry #fyppppppppp",
-   "format": "Reel",
-   "views": 1390,
-   "likes": 20,
-   "comments": 2,
-   "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/906074550_5635150536710491_159010015340611274_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NDQ2MzgxMTYxMjA3NTIwMzA1MDY4Mjc2MjY0MzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9zIn0%3D&_nc_ohc=I1z5QnGrD4gQ7kNvwFVUcyw&_nc_oc=Adqxntv80iySy87ZroYMYn6-ym8MGWQLDFFLuYgegFkAx5Fr4-_jQS8Zk3FrnN3tygs91WBP8ixM86eLiUSc0Tc-&_nc_zt=23&se=-1&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=WGuuJAXHRKGE4bzePrJ7iQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQIAAAA&oh=00_AQV26HaB5O1ypIkB4k-L-_jtbElkXFrGyKUWEFBVnh-zCw&oe=6B249ACC",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 1353
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 1355
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 1366
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 1367
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 1369
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 1369
-    },
-    {
-     "t": "2026-12-11T10:07:45.652Z",
-     "v": 1369
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 1373
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 1375
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 1375
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 1378
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 1380
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 1381
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 1381
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1389
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1390
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_Dgpxu2RBA2r.jpg",
-   "thumbSrc": "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/906074550_5635150536710491_159010015340611274_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NDQ2MzgxMTYxMjA3NTIwMzA1MDY4Mjc2MjY0MzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9zIn0%3D&_nc_ohc=I1z5QnGrD4gQ7kNvwFVUcyw&_nc_oc=Adqxntv80iySy87ZroYMYn6-ym8MGWQLDFFLuYgegFkAx5Fr4-_jQS8Zk3FrnN3tygs91WBP8ixM86eLiUSc0Tc-&_nc_zt=23&se=-1&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=WGuuJAXHRKGE4bzePrJ7iQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQIAAAA&oh=00_AQV26HaB5O1ypIkB4k-L-_jtbElkXFrGyKUWEFBVnh-zCw&oe=6B249ACC"
-  },
-  {
-   "id": "Instagram:DgpybHySBoV",
-   "date": "2026-12-07",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgpybHySBoV/",
-   "topic": "recognising ≠ understanding",
-   "format": "Reel",
-   "views": 474,
-   "likes": 25,
-   "comments": 1,
-   "thumb": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/944934096_4496708910640115_789284887304144191_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NzUwNjI4MDMwNzIyMTExNDA2NDEwNDg1ODE4NTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=BQKUgpJCawYQ7kNvwHglwls&_nc_oc=Adriqs7JeZTyOszwjP6zu1AR_Lc3pSnTGKamxFfu-P1IpbmWlARB7s5lWsGvNzaYO-U&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUXwzpk0M7QFWN-gAPv8sILoAvCWNLHX_TB10f9RuBhUQ&oe=6B24937F",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 473
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-12T17:04:45.264Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 474
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 474
-    }
-   ],
-   "thumbFile": "thumbs/Instagram_DgpybHySBoV.jpg",
-   "thumbSrc": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/944934096_4496708910640115_789284887304144191_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk4NzUwNjI4MDMwNzIyMTExNDA2NDEwNDg1ODE4NTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=BQKUgpJCawYQ7kNvwHglwls&_nc_oc=Adriqs7JeZTyOszwjP6zu1AR_Lc3pSnTGKamxFfu-P1IpbmWlARB7s5lWsGvNzaYO-U&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUXwzpk0M7QFWN-gAPv8sILoAvCWNLHX_TB10f9RuBhUQ&oe=6B24937F"
-  },
-  {
-   "id": "YouTube:94ywGY54u_U",
-   "date": "2026-12-02",
-   "creatorId": "CUR-002",
-   "platform": "YouTube",
-   "link": "https://www.youtube.com/shorts/94ywGY54u_U",
-   "topic": "It’s getting worse and I’m a part of it🥲 #chatgpt #brainrot #ai #studytok #curry",
-   "format": "Short",
-   "views": 1408,
-   "likes": 21,
-   "comments": 0,
-   "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
-   "placeholder": false,
-   "updated": "2026-12-13T15:16:02.037Z",
-   "history": [
-    {
-     "t": "2026-12-08T15:40:11.488Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-08T23:35:44.647Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-09T11:28:24.619Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-10T03:06:58.776Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-10T08:46:52.847Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-10T15:11:30.477Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-10T21:25:11.442Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-10T22:50:33.025Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-11T03:39:30.036Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-11T09:55:27.612Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-11T10:05:32.844Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-11T10:07:46.480Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-11T15:11:30.788Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-11T16:15:25.210Z",
-     "v": 1407
-    },
-    {
-     "t": "2026-12-11T22:36:14.737Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-12T04:44:13.619Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-12T09:38:10.849Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-12T10:56:16.218Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-12T17:04:46.050Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-12T23:13:56.540Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-13T04:30:55.716Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-13T05:24:27.950Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-13T11:34:49.358Z",
-     "v": 1408
-    },
-    {
-     "t": "2026-12-13T15:16:02.037Z",
-     "v": 1408
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgaoJS9yWmD",
-   "date": "2026-12-02",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgaoJS9yWmD/",
-   "topic": "1am learning hits different ",
-   "format": "Reel",
-   "views": 451,
-   "likes": 31,
-   "comments": 1,
-   "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/938384995_1168157525961251_1185471525611304636_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcyMDE3NjIxODEzOTAxMTExMjk5MTkyMDMxNDUwNTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=Of17WnYqAzoQ7kNvwEPzo8h&_nc_oc=Adqj9Yl60rgz06v9ONjVBRHamsMSi4zyBa_MUhOUfEWqAdJDNPTl0g8yRRTUsxi4BDE&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWvPK6djHlLwE2d_x9W04aY6NAUdCrIG6-WO36EuB6bnQ&oe=6B249B4F",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgaoJS9yWmD.jpg",
-   "thumbSrc": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/938384995_1168157525961251_1185471525611304636_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcyMDE3NjIxODEzOTAxMTExMjk5MTkyMDMxNDUwNTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=Of17WnYqAzoQ7kNvwEPzo8h&_nc_oc=Adqj9Yl60rgz06v9ONjVBRHamsMSi4zyBa_MUhOUfEWqAdJDNPTl0g8yRRTUsxi4BDE&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWvPK6djHlLwE2d_x9W04aY6NAUdCrIG6-WO36EuB6bnQ&oe=6B249B4F",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-12T17:04:45.264Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 451
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 451
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgdF-ihIIXR",
-   "date": "2026-12-02",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgdF-ihIIXR/",
-   "topic": "1am learning hits different",
-   "format": "Reel",
-   "views": 589,
-   "likes": 21,
-   "comments": 0,
-   "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940006584_18122853145859948_6990952587165412520_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzQxNDMyODM1MTY4ODE0NTE4MTIyODUzMTQyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=scwdse1aaucQ7kNvwGIb3DA&_nc_oc=Adpve3Xr7VBJdHKTJKSdynh9Qj0N7WhDWz80FtqjePXL1HI24MHdoFG4AebWsSDJ5b7MSjucHaxYdpnWobYiLs3a&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXjjiThfnwFLjfYkLBT2KUsRsu6UVe0Qed6DjUhwXbeYQ&oe=6B2499F2",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgdF-ihIIXR.jpg",
-   "thumbSrc": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940006584_18122853145859948_6990952587165412520_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzQxNDMyODM1MTY4ODE0NTE4MTIyODUzMTQyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=scwdse1aaucQ7kNvwGIb3DA&_nc_oc=Adpve3Xr7VBJdHKTJKSdynh9Qj0N7WhDWz80FtqjePXL1HI24MHdoFG4AebWsSDJ5b7MSjucHaxYdpnWobYiLs3a&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXjjiThfnwFLjfYkLBT2KUsRsu6UVe0Qed6DjUhwXbeYQ&oe=6B2499F2",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 573
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 576
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 580
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 580
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 580
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 580
-    },
-    {
-     "t": "2026-12-11T10:07:45.652Z",
-     "v": 580
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 582
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 582
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 582
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 583
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 585
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 588
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 589
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 589
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 589
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgakgvRojv2",
-   "date": "2026-12-01",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgakgvRojv2/",
-   "topic": "it’s getting worse and i’m part of it🥲",
-   "format": "Reel",
-   "views": 1564,
-   "likes": 0,
-   "comments": 2,
-   "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940347524_18122601958859948_4723214734732512531_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcwNDE5NDk3NzgwNzM1MDE4MTIyNjAxOTU1ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=px2mqCdtieoQ7kNvwETBEMz&_nc_oc=AdpanMsT4AU1fwcbQxIPC0OX5m1BrsduacUPn8Pm2LEIxhQDqgIqXwTm1nq-fdW4c3bli0lbuFyEPGw_FXQJjyxM&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWEVdSF9iAvPHCKqkvpTB-l2_8M8Jcz99UK6r5WOGnyXg&oe=6B247A95",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgakgvRojv2.jpg",
-   "thumbSrc": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/940347524_18122601958859948_4723214734732512531_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjcwNDE5NDk3NzgwNzM1MDE4MTIyNjAxOTU1ODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=px2mqCdtieoQ7kNvwETBEMz&_nc_oc=AdpanMsT4AU1fwcbQxIPC0OX5m1BrsduacUPn8Pm2LEIxhQDqgIqXwTm1nq-fdW4c3bli0lbuFyEPGw_FXQJjyxM&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWEVdSF9iAvPHCKqkvpTB-l2_8M8Jcz99UK6r5WOGnyXg&oe=6B247A95",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 1550
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 1553
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 1555
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 1555
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 1556
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 1556
-    },
-    {
-     "t": "2026-12-11T10:07:45.652Z",
-     "v": 1556
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 1559
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 1559
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 1562
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 1564
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 1564
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 1564
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 1564
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1564
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1564
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgXMUhlzkrR",
-   "date": "2026-11-30",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgXMUhlzkrR/",
-   "topic": "Things that can cure your brainrot, no detox needed✨👀",
-   "format": "Reel",
-   "views": 1924,
-   "likes": 34,
-   "comments": 0,
-   "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/936558081_18122248666859948_3000967644204734189_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTc1MzM3NzYwMzczNDIyNTE4MTIyMjQ4NjYzODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=TXxm04SSZVoQ7kNvwFxCM7C&_nc_oc=Adp_1zM99M6IeKVgjDvCu5zfpyD81VyHk50Zw1Kzzh8vgFhtOIO3KZB7Z-zS1YOVN9rDzn-fGUBeSg-bD9_znLMz&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXEGp-nyXLMQmL-fTjdt2wOw7TAcJqiCgDdKun0e1wpfQ&oe=6B2495AD",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgXMUhlzkrR.jpg",
-   "thumbSrc": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/936558081_18122248666859948_3000967644204734189_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTc1MzM3NzYwMzczNDIyNTE4MTIyMjQ4NjYzODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=TXxm04SSZVoQ7kNvwFxCM7C&_nc_oc=Adp_1zM99M6IeKVgjDvCu5zfpyD81VyHk50Zw1Kzzh8vgFhtOIO3KZB7Z-zS1YOVN9rDzn-fGUBeSg-bD9_znLMz&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXEGp-nyXLMQmL-fTjdt2wOw7TAcJqiCgDdKun0e1wpfQ&oe=6B2495AD",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 1922
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1924
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1924
-    }
-   ]
-  },
-  {
-   "id": "YouTube:Zo9cJ3Pe6sM",
-   "date": "2026-11-29",
-   "creatorId": "CUR-002",
-   "platform": "YouTube",
-   "link": "https://www.youtube.com/shorts/Zo9cJ3Pe6sM",
-   "topic": "Romanticise having a healthy mind, a curious brain and an attention span longer than 15 se",
-   "format": "Short",
-   "views": 46,
-   "likes": 4,
-   "comments": 0,
-   "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
-   "placeholder": false,
-   "updated": "2026-12-13T15:16:02.037Z",
-   "history": [
-    {
-     "t": "2026-12-08T15:40:11.488Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-08T23:35:44.647Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-09T11:28:24.619Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-10T03:06:58.776Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-10T08:46:52.847Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-10T15:11:30.478Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-10T21:25:11.442Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-10T22:50:33.025Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-11T03:39:30.036Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-11T09:55:27.612Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-11T10:05:32.844Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-11T10:07:46.480Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-11T15:11:30.788Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-11T16:15:25.211Z",
-     "v": 45
-    },
-    {
-     "t": "2026-12-11T22:36:14.737Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-12T04:44:13.619Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-12T09:38:10.849Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-12T10:56:16.218Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-12T17:04:46.050Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-12T23:13:56.540Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-13T04:30:55.716Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-13T05:24:27.950Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-13T11:34:49.358Z",
-     "v": 46
-    },
-    {
-     "t": "2026-12-13T15:16:02.037Z",
-     "v": 46
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgUf-3YzezC",
-   "date": "2026-11-29",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgUf-3YzezC/",
-   "topic": "Small daily habits can make a big difference. Protect your attention, keep learning, prior",
-   "format": "Reel",
-   "views": 1752,
-   "likes": 34,
-   "comments": 4,
-   "thumb": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/936856650_18121970158859948_7398924676126430228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDk5NTQyNTE3OTUyODM4NjE4MTIxOTcwMTUyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=ehiRuV87Qw4Q7kNvwELPXcL&_nc_oc=AdpGF4hahXTOXJ1js8_ui8TkGkerX_7ZmswsHowFHAHJaEL3h5RkNgnbIiaXvrB0dJjNLzXuydHHRVn6i7hKqW9Q&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWAlcqTnyigwst0GnaY6NQbKDPRp1NebBn6QKDz7slJbA&oe=6B249427",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgUf-3YzezC.jpg",
-   "thumbSrc": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/936856650_18121970158859948_7398924676126430228_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDk5NTQyNTE3OTUyODM4NjE4MTIxOTcwMTUyODU5OTQ4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=ehiRuV87Qw4Q7kNvwELPXcL&_nc_oc=AdpGF4hahXTOXJ1js8_ui8TkGkerX_7ZmswsHowFHAHJaEL3h5RkNgnbIiaXvrB0dJjNLzXuydHHRVn6i7hKqW9Q&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWAlcqTnyigwst0GnaY6NQbKDPRp1NebBn6QKDz7slJbA&oe=6B249427",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 1752
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 1752
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgSNwBLzWni",
-   "date": "2026-11-28",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgSNwBLzWni/",
-   "topic": "The way we’re using AI needs to be studied 😭",
-   "format": "Video",
-   "views": 2510,
-   "likes": 35,
-   "comments": 3,
-   "thumb": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/931365026_1176843011698186_7191120174773704818_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MjI5MDExNjAzNzA5MDExNTgwNTcxMjAyOTg5NjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMucyJ9&_nc_ohc=dspsMRqkZAoQ7kNvwGPsOZA&_nc_oc=AdqernjVrHUqBMDhzEaGs-0-NPe_A35KTXtGcxKlvaiqqolGxTD2_o1l8jsT4vlap5THWKuSaCYEAmAsbqJESN99&_nc_zt=23&se=-1&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQIAAAA&oh=00_AQUnquInZ_TpLoAWOXusDJ_PapGYhnVVUWD_E2Zp95cyfQ&oe=6B249215",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgSNwBLzWni.jpg",
-   "thumbSrc": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/931365026_1176843011698186_7191120174773704818_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MjI5MDExNjAzNzA5MDExNTgwNTcxMjAyOTg5NjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMucyJ9&_nc_ohc=dspsMRqkZAoQ7kNvwGPsOZA&_nc_oc=AdqernjVrHUqBMDhzEaGs-0-NPe_A35KTXtGcxKlvaiqqolGxTD2_o1l8jsT4vlap5THWKuSaCYEAmAsbqJESN99&_nc_zt=23&se=-1&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=lHW9vSpKd2DiXhnc5Phg4g&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUOJQIAAAA&oh=00_AQUnquInZ_TpLoAWOXusDJ_PapGYhnVVUWD_E2Zp95cyfQ&oe=6B249215",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-11T09:55:26.888Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-11T16:15:24.341Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-12T17:04:45.263Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-13T11:34:48.541Z",
-     "v": 2510
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 2510
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgSNdc_OOhe",
-   "date": "2026-11-28",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgSNdc_OOhe/",
-   "topic": "10 YouTube videos worth more than an hour of scrolling. Save this for later 📌 #youtube #l",
-   "format": "Video",
-   "views": 560,
-   "likes": 24,
-   "comments": 0,
-   "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/931507958_4470782283176673_4934697127093213282_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MTAxNDI5OTY5MTEwMjE4NjY1MzgyNzQzNzEwMTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=72wXAR8fkloQ7kNvwHepZs-&_nc_oc=AdroVIkZlE1xcqaQt5zxMAOajIhEybjVsU6-MMWYX7aToTfR1UPCpfOj-_zsN6kcFcs&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXtPsQCv9ucQm1vK1XRvqf21B9rjocfHuyHliPi0aa4wQ&oe=6B249DA1",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgSNdc_OOhe.jpg",
-   "thumbSrc": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/931507958_4470782283176673_4934697127093213282_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDM1MTAxNDI5OTY5MTEwMjE4NjY1MzgyNzQzNzEwMTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=72wXAR8fkloQ7kNvwHepZs-&_nc_oc=AdroVIkZlE1xcqaQt5zxMAOajIhEybjVsU6-MMWYX7aToTfR1UPCpfOj-_zsN6kcFcs&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXtPsQCv9ucQm1vK1XRvqf21B9rjocfHuyHliPi0aa4wQ&oe=6B249DA1",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-12T17:04:45.264Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 560
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 560
-    }
-   ]
-  },
-  {
-   "id": "Instagram:DgSJIfWOe38",
-   "date": "2026-11-28",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "link": "https://www.instagram.com/p/DgSJIfWOe38/",
-   "topic": "Brain fog is real 🦁 What's your fix? #brainfog #studentlife #productivity #chatgpt",
-   "format": "Video",
-   "views": 646,
-   "likes": 33,
-   "comments": 1,
-   "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/936121181_2418719915202246_3461147581483224544_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDMzMTk4MTUzODA2MTgyMDExNTExOTY1Nzc2NjkwMjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RsmejyrRp1oQ7kNvwFDEBWt&_nc_oc=AdpUvWg-DrmBM-mg9RZxJNgtWd3lKivrzpWS0r4WdBR2ziOGZyjB98S8_0w5CUtQX8Y&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWuk6zoD_IeklqDw-MjF1dhukk2O7mX5Jye_Biqpp6z4A&oe=6B2475BE",
-   "placeholder": false,
-   "thumbFile": "thumbs/Instagram_DgSJIfWOe38.jpg",
-   "thumbSrc": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/936121181_2418719915202246_3461147581483224544_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDMzMTk4MTUzODA2MTgyMDExNTExOTY1Nzc2NjkwMjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=RsmejyrRp1oQ7kNvwFDEBWt&_nc_oc=AdpUvWg-DrmBM-mg9RZxJNgtWd3lKivrzpWS0r4WdBR2ziOGZyjB98S8_0w5CUtQX8Y&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=PRL35j8zjt1EhHO5DjOOBA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWuk6zoD_IeklqDw-MjF1dhukk2O7mX5Jye_Biqpp6z4A&oe=6B2475BE",
-   "updated": "2026-12-13T15:16:01.316Z",
-   "history": [
-    {
-     "t": "2026-12-10T08:46:52.627Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-10T15:11:30.209Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-10T21:25:10.739Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-11T03:39:29.838Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-11T09:55:26.889Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-11T10:05:32.172Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-11T10:07:45.653Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-11T16:15:24.342Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-11T22:36:14.047Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-12T04:44:12.941Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-12T10:56:15.992Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-12T17:04:45.264Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-12T23:13:53.828Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-13T05:24:27.102Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-13T11:34:48.542Z",
-     "v": 646
-    },
-    {
-     "t": "2026-12-13T15:16:01.316Z",
-     "v": 646
-    }
-   ]
-  },
-  {
-   "id": "YouTube:gYLSVpV2oBU",
-   "date": "2026-11-28",
-   "creatorId": "CUR-002",
-   "platform": "YouTube",
-   "link": "https://www.youtube.com/shorts/gYLSVpV2oBU",
-   "topic": "The way we are using AI needs to be studied😭 #chatgpt #genzhumor #funny #brainrot #funny",
-   "format": "Short",
-   "views": 1362,
-   "likes": 7,
-   "comments": 0,
-   "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
-   "placeholder": false,
-   "updated": "2026-12-13T15:16:02.037Z",
-   "history": [
-    {
-     "t": "2026-12-08T15:40:11.488Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-08T23:35:44.647Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-09T11:28:24.619Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-10T03:06:58.776Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-10T08:46:52.847Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-10T15:11:30.478Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-10T21:25:11.442Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-10T22:50:33.025Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-11T03:39:30.036Z",
-     "v": 1358
-    },
-    {
-     "t": "2026-12-11T09:55:27.613Z",
-     "v": 1359
-    },
-    {
-     "t": "2026-12-11T10:05:32.844Z",
-     "v": 1359
-    },
-    {
-     "t": "2026-12-11T10:07:46.480Z",
-     "v": 1359
-    },
-    {
-     "t": "2026-12-11T15:11:30.788Z",
-     "v": 1359
-    },
-    {
-     "t": "2026-12-11T16:15:25.211Z",
-     "v": 1359
-    },
-    {
-     "t": "2026-12-11T22:36:14.738Z",
-     "v": 1361
-    },
-    {
-     "t": "2026-12-12T04:44:13.619Z",
-     "v": 1361
-    },
-    {
-     "t": "2026-12-12T09:38:10.849Z",
-     "v": 1361
-    },
-    {
-     "t": "2026-12-12T10:56:16.218Z",
-     "v": 1361
-    },
-    {
-     "t": "2026-12-12T17:04:46.050Z",
-     "v": 1362
-    },
-    {
-     "t": "2026-12-12T23:13:56.540Z",
-     "v": 1362
-    },
-    {
-     "t": "2026-12-13T04:30:55.716Z",
-     "v": 1362
-    },
-    {
-     "t": "2026-12-13T05:24:27.950Z",
-     "v": 1362
-    },
-    {
-     "t": "2026-12-13T11:34:49.358Z",
-     "v": 1362
-    },
-    {
-     "t": "2026-12-13T15:16:02.037Z",
-     "v": 1362
-    }
-   ]
-  }
- ],
- "snapshots": [
-  {
-   "date": "2026-11-24",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 17
-  },
-  {
-   "date": "2026-11-25",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 19
-  },
-  {
-   "date": "2026-11-26",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 19
-  },
-  {
-   "date": "2026-11-27",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 20
-  },
-  {
-   "date": "2026-11-28",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 22
-  },
-  {
-   "date": "2026-11-28",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 4
-  },
-  {
-   "date": "2026-11-29",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 21
-  },
-  {
-   "date": "2026-11-29",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 6
-  },
-  {
-   "date": "2026-11-30",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 26
-  },
-  {
-   "date": "2026-11-30",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 6
-  },
-  {
-   "date": "2026-12-01",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 30
-  },
-  {
-   "date": "2026-12-01",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 10
-  },
-  {
-   "date": "2026-12-02",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 30
-  },
-  {
-   "date": "2026-12-02",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 11
-  },
-  {
-   "date": "2026-12-03",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 32
-  },
-  {
-   "date": "2026-12-03",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 11
-  },
-  {
-   "date": "2026-12-04",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 34
-  },
-  {
-   "date": "2026-12-04",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 12
-  },
-  {
-   "date": "2026-12-05",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 34
-  },
-  {
-   "date": "2026-12-05",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 12
-  },
-  {
-   "date": "2026-12-06",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 34
-  },
-  {
-   "date": "2026-12-06",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 12
-  },
-  {
-   "date": "2026-12-07",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 34
-  },
-  {
-   "date": "2026-12-07",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 12
-  },
-  {
-   "date": "2026-12-08",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 34
-  },
-  {
-   "date": "2026-12-08",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 13
-  },
-  {
-   "date": "2026-12-09",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 34
-  },
-  {
-   "date": "2026-12-09",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 16
-  },
-  {
-   "date": "2026-12-10",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 35
-  },
-  {
-   "date": "2026-12-10",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 18
-  },
-  {
-   "date": "2026-12-11",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 35
-  },
-  {
-   "date": "2026-12-11",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 20
-  },
-  {
-   "date": "2026-12-11",
-   "creatorId": "CUR-006",
-   "platform": "Instagram",
-   "followers": 0
-  },
-  {
-   "date": "2026-12-12",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 35
-  },
-  {
-   "date": "2026-12-12",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 22
-  },
-  {
-   "date": "2026-12-12",
-   "creatorId": "CUR-006",
-   "platform": "Instagram",
-   "followers": 0
-  },
-  {
-   "date": "2026-12-13",
-   "creatorId": "CUR-002",
-   "platform": "Instagram",
-   "followers": 35
-  },
-  {
-   "date": "2026-12-13",
-   "creatorId": "CUR-005",
-   "platform": "Instagram",
-   "followers": 22
-  },
-  {
-   "date": "2026-12-13",
-   "creatorId": "CUR-006",
-   "platform": "Instagram",
-   "followers": 0
-  },
-  {
-   "date": "2026-12-13",
-   "creatorId": "CUR-008",
-   "platform": "Instagram",
-   "followers": 0
-  },
-  {
-   "date": "2026-12-13",
-   "creatorId": "CUR-009",
-   "platform": "Instagram",
-   "followers": 0
-  },
-  {
-   "date": "2026-12-13",
-   "creatorId": "CUR-010",
-   "platform": "Instagram",
-   "followers": 0
-  }
- ],
- "updatedAt": "2026-12-13T15:17:09.781Z",
- "lastCounts": "2026-12-13T15:17:09.003Z",
- "lastApify": "2026-12-13T15:16:01.316Z"
+  ],
+  "updatedAt": "2026-12-13T15:17:09.781Z",
+  "lastCounts": "2026-12-13T15:17:09.003Z",
+  "lastApify": "2026-12-13T15:16:01.316Z"
 }
