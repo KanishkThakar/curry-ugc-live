@@ -42,5 +42,38 @@
     "videosPerDay": 2,
     "instagram": "purvi.askswhy",
     "youtube": "https://www.youtube.com/@Purvi.AsksWhy"
+  },
+  {
+    "id": "CUR-008",
+    "name": "Ruppal",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-13",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "rup.unscripted",
+    "youtube": ""
+  },
+  {
+    "id": "CUR-009",
+    "name": "Ujjwal",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-13",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "ujjwal.understands",
+    "youtube": ""
+  },
+  {
+    "id": "CUR-010",
+    "name": "Sneha",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-13",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "sneha.thinks",
+    "youtube": "https://www.youtube.com/@sneha.thinkss"
   }
 ]
