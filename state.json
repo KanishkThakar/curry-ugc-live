@@ -13,7 +13,7 @@
    },
    "yt": {
     "channelId": "UCw4s_M2zXDfEcy14raQQXiQ",
-    "title": "Error 503 (Server Error)!!1"
+    "title": "Harshita Madan"
    }
   },
   "CUR-005": {
@@ -45,7 +45,7 @@
    },
    "yt": {
     "channelId": "UCLsW3LbGa-VWE4FIdKyUzNg",
-    "title": "Error 503 (Server Error)!!1"
+    "title": "Purvi.AsksWhy"
    }
   },
   "CUR-008": {
@@ -442,7 +442,7 @@
    "likes": 0,
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/F5s3bjSDQqA/hqdefault.jpg",
-   "updated": "2026-12-15T22:50:05.499Z",
+   "updated": "2026-12-16T08:36:49.872Z",
    "history": [
     {
      "t": "2026-12-12T17:04:46.203Z",
@@ -515,6 +515,10 @@
     {
      "t": "2026-12-15T22:50:05.499Z",
      "v": 1391
+    },
+    {
+     "t": "2026-12-16T08:36:49.872Z",
+     "v": 1391
     }
    ]
   },
@@ -530,7 +534,7 @@
    "likes": 4,
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/G7VOmRI9JLc/hqdefault.jpg",
-   "updated": "2026-12-15T22:50:05.499Z",
+   "updated": "2026-12-16T08:36:49.872Z",
    "history": [
     {
      "t": "2026-12-11T15:11:30.965Z",
@@ -626,6 +630,10 @@
     },
     {
      "t": "2026-12-15T22:50:05.499Z",
+     "v": 1307
+    },
+    {
+     "t": "2026-12-16T08:36:49.872Z",
      "v": 1307
     }
    ]
@@ -1819,7 +1827,7 @@
    "comments": 0,
    "thumb": "https://i2.ytimg.com/vi/94ywGY54u_U/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-15T22:50:05.277Z",
+   "updated": "2026-12-16T08:36:49.579Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -1963,6 +1971,10 @@
     },
     {
      "t": "2026-12-15T22:50:05.277Z",
+     "v": 1411
+    },
+    {
+     "t": "2026-12-16T08:36:49.579Z",
      "v": 1411
     }
    ]
@@ -2472,7 +2484,7 @@
    "comments": 0,
    "thumb": "https://i3.ytimg.com/vi/Zo9cJ3Pe6sM/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-15T22:50:05.277Z",
+   "updated": "2026-12-16T08:36:49.579Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -2616,6 +2628,10 @@
     },
     {
      "t": "2026-12-15T22:50:05.277Z",
+     "v": 50
+    },
+    {
+     "t": "2026-12-16T08:36:49.579Z",
      "v": 50
     }
    ]
@@ -3117,7 +3133,7 @@
    "comments": 0,
    "thumb": "https://i4.ytimg.com/vi/gYLSVpV2oBU/hqdefault.jpg",
    "placeholder": false,
-   "updated": "2026-12-15T22:50:05.277Z",
+   "updated": "2026-12-16T08:36:49.579Z",
    "history": [
     {
      "t": "2026-12-08T15:40:11.488Z",
@@ -3261,6 +3277,10 @@
     },
     {
      "t": "2026-12-15T22:50:05.277Z",
+     "v": 1367
+    },
+    {
+     "t": "2026-12-16T08:36:49.579Z",
      "v": 1367
     }
    ]
@@ -3628,7 +3648,7 @@
    "followers": 1
   }
  ],
- "updatedAt": "2026-12-16T08:07:08.338Z",
+ "updatedAt": "2026-12-16T08:36:50.008Z",
  "lastCounts": "2026-12-16T08:07:08.218Z",
  "lastApify": "2026-12-16T05:00:56.873Z"
 }
