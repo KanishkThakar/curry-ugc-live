@@ -108,5 +108,16 @@
     "videosPerDay": 2,
     "instagram": "samcreates71",
     "youtube": ""
+  },
+  {
+    "id": "CUR-015",
+    "name": "Ananya",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-18",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "ananya.builds",
+    "youtube": ""
   }
 ]
