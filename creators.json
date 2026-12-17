@@ -64,5 +64,38 @@
     "videosPerDay": 2,
     "instagram": "sneha.thinks",
     "youtube": "https://www.youtube.com/@sneha.thinkss"
+  },
+  {
+    "id": "CUR-011",
+    "name": "Aradhana",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-18",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "aradhana_understands",
+    "youtube": "https://www.youtube.com/@Aradhana_understands"
+  },
+  {
+    "id": "CUR-012",
+    "name": "Shubhi",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-18",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "shubhi.understands",
+    "youtube": "https://youtube.com/@shubhi.understands"
+  },
+  {
+    "id": "CUR-013",
+    "name": "Bimrisha",
+    "status": "Onboarded",
+    "niche": "AI, tech & startup explainers",
+    "onboarded": "2026-12-18",
+    "postingStart": "",
+    "videosPerDay": 2,
+    "instagram": "bim.understands_style",
+    "youtube": ""
   }
 ]
